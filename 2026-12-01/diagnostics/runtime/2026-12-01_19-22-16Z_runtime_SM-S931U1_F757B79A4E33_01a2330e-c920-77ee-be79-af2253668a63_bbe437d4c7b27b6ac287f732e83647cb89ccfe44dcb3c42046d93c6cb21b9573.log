@@ -1,0 +1,587 @@
+event_utc=2026-12-01T19:22:30.557944Z
+capture_start_utc=2026-12-01T19:22:30.525Z
+capture_end_utc=2026-12-01T19:51:45.604856Z
+collection_scope=process_runtime_segment
+collector_process_session=4601f787-ee9a-437d-be97-7136929befc5
+collector_process_pid=17190
+survey_id=01a2330e-c920-77ee-be79-af2253668a63
+survey_active_start_utc=2026-12-01T19:22:30.525Z
+survey_active_end_utc=active at capture
+survey_process_session=4601f787-ee9a-437d-be97-7136929befc5
+survey_process_pid=17190
+=== RuntimeLogStore Header ===
+ts=2026-12-01T19:22:30.557944Z
+v2_process_session=4601f787-ee9a-437d-be97-7136929befc5
+v2_profile=PRODUCTION
+fileNameFormat=LEGACY
+appId=com.negi.survey
+versionName=0.0.1
+versionCode=184
+debug=false
+device=samsung SM-S931U1
+sdk=37
+pid=17190
+==============================
+2026-12-01T19:22:30.558Z I/RuntimeLogStore [rtlog-io] --- rotated (reason=survey_started) ---
+2026-12-01T19:22:30.525Z D/SurveyVM [main] activateRunIfNeeded(advanceToNext:Pre1) -> runNoteLen=0, draftCleared=true, uuid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:22:30.525Z D/SurveyVM [main] push -> Pre1, navSize=2, stackSize=2
+2026-12-01T19:22:37.096Z D/SurveyVM [main] push -> Pre2, navSize=3, stackSize=3
+2026-12-01T19:22:43.476Z D/SurveyVM [main] push -> Pre3, navSize=4, stackSize=4
+2026-12-01T19:22:49.839Z D/SurveyVM [main] push -> Pre4, navSize=5, stackSize=5
+2026-12-01T19:22:56.155Z D/SurveyVM [main] push -> Pre5, navSize=6, stackSize=6
+2026-12-01T19:23:04.447Z D/SurveyVM [main] push -> Q00, navSize=7, stackSize=7
+2026-12-01T19:23:15.158Z D/SurveyVM [main] clearAudioRefs -> q=ConsentDeclined
+2026-12-01T19:23:15.159Z D/SurveyVM [main] push -> Q01, navSize=8, stackSize=8
+2026-12-01T19:23:28.205Z D/SurveyVM [main] push -> Q02, navSize=9, stackSize=9
+2026-12-01T19:23:36.517Z D/SurveyVM [main] push -> Q03, navSize=10, stackSize=10
+2026-12-01T19:23:51.895Z D/SurveyVM [main] push -> Q04, navSize=11, stackSize=11
+2026-12-01T19:23:58.292Z D/SurveyVM [main] push -> Q05, navSize=12, stackSize=12
+2026-12-01T19:24:04.632Z D/SurveyVM [main] push -> Q06, navSize=13, stackSize=13
+2026-12-01T19:24:14.045Z D/SurveyVM [main] push -> Q07, navSize=14, stackSize=14
+2026-12-01T19:24:14.067Z D/SurveyVM [main] hasTwoStepPrompt[Q07] -> true (eval=244, fu=155)
+2026-12-01T19:24:32.754Z D/AiScreen [main] Speech started (node=Q07 role=MAIN)
+2026-12-01T19:26:32.384Z D/SurveyVM [DefaultDispatcher-worker-3] addAudioRef -> q=Q07, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q07_8e4a0e1f-fa13-4414-8f5f-125b63ddfff5.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:26:32.451Z D/AiScreen [main] Speech committed (node=Q07 role=MAIN len=902)
+2026-12-01T19:26:40.584Z D/SurveyVM [main] getEvalPrompt[Q07] -> len=1215
+2026-12-01T19:26:40.589Z D/LiteRtRepository [DefaultDispatcher-worker-6] [11] request start model='Gemma3n4B' prompt.len=3733 sha=7548ae3f6c97b4aa gateWaitMs=1
+2026-12-01T19:26:40.589Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=000] [11] PROMPT (FULL) sha=7548ae3f6c97b4aa
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo la jibu: kama FAW iliathiri zao na, kama ndiyo, angalau maelezo moja mahususi ya athari yake, kama vile upotevu wa mavuno au aina ya uharibifu wa zao.
+Question: Je, wadudu wanaoitwa Fall Armyworm wamewahi kushambulia mahindi yako? Kama ndiyo, ulipata hasara gani?
+Original answer: ndio viwavajeshi vimeshambulia mahindi yangu mara kadhaa mara ya kwanza nilivyoona ni kama miaka sita iliyopita wakati wa mvua za masika mwanzoni siku jua ni nini miliona vishimo vidogo kwenye majani na uchafu kama unga wa mbao ndani ya kitovu cha mimea michanga ni kadhani ni yule kunza wa kawaida wa Stick baik
+mweni ndani ya wiki mbili majani alikuwa 
+2026-12-01T19:26:40.590Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=001] ya miraruka vibaya na mimea mingi ilionekana kama imekatoa kwa panga baadae viwavi vingine viliingia hata kwenye mahindi na kula punje za juu msimu huo kwenye ekari zangu mbili ambapo kwa kawaida huvuna magunia kama kumi na nane nilipata magunia kumi na moja tu kwa hivyo nilipoteza magunia kama saba kwa sababu ya viwavijeshi baada ya hapo nilianza kunyunizia dawa lakini dawa ni gali na wakati
+mwingine na nyunizia mara mbili au tatu kwa msimu mmoja msimu uliyopita vilikuja tena lakini kwa sababu nilinyunizia mapema nilipoteza magunia mawili tu
+Answered followup pairs:
+2026-12-01T19:26:40.590Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:26:40.590Z D/LiteRtRepository [DefaultDispatcher-worker-3] [11] initializeIfNeeded ok initMs=1
+2026-12-01T19:26:40.590Z D/LiteRtLM [DefaultDispatcher-worker-3] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=11 hasText=true originalTextLen=3733 effectiveTextLen=3733 images=0 audioClips=0
+2026-12-01T19:26:40.591Z D/LiteRtLM [DefaultDispatcher-worker-3] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=11 len=3733 maxOutputTokens=64
+2026-12-01T19:26:40.610Z D/LiteRtLM [DefaultDispatcher-worker-3] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=11 dispatchMs=20
+2026-12-01T19:26:44.889Z W/LiteRtLM [Thread-227] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=11 ttftMs=4299 dispatchMs=20 postDispatchTtftMs=4279 requestToFirstOutputMs=4299
+2026-12-01T19:26:46.725Z W/LiteRtLM [Thread-248] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=11 ttftMs=4299 dispatchMs=20 postDispatchTtftMs=4279 totalMs=6135 callbacks=21 outputChars=61 cancelled=false error=false requestTotalMs=6135
+2026-12-01T19:26:46.725Z I/LiteRtLM [Thread-248] LiteRT completion: runId=11 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=61 callbacks=21
+2026-12-01T19:26:46.725Z D/LiteRtRepository [main] [11] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:26:46.725Z D/LiteRtRepository [main] [11] native cleanup safepoint
+2026-12-01T19:26:46.728Z I/AiViewModel [DefaultDispatcher-worker-7] run[1] done: phase=EVAL mode=EVAL_JSON score=90 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:26:46.729Z D/LiteRtRepository [DefaultDispatcher-worker-7] [11] Conversation reset completed after safepoint
+2026-12-01T19:26:46.729Z D/LiteRtRepository [DefaultDispatcher-worker-3] [part=000] [11] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=11 model='Gemma3n4B' reason=native-terminated
+totalMs=6140 inferenceMs=6139 firstTokenMs=4299
+logicalDone=true logicalDoneAt=182734982
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=4 lastEventMsAgo=4
+chunks=21 emittedChars=61 capturedAll=true out.len=61
+=== OUTPUT (FULL) ===
+{"score": 90, "missing_points": [], "followup_needed": false}
+2026-12-01T19:26:58.623Z D/SurveyVM [main] push -> Q08, navSize=15, stackSize=15
+2026-12-01T19:26:58.630Z D/SurveyVM [main] hasTwoStepPrompt[Q08] -> true (eval=198, fu=223)
+2026-12-01T19:27:05.892Z D/AiScreen [main] Speech started (node=Q08 role=MAIN)
+2026-12-01T19:28:56.304Z D/SurveyVM [DefaultDispatcher-worker-3] addAudioRef -> q=Q08, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q08_659f4905-231c-4602-b87c-98c614be946b.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:28:56.379Z D/AiScreen [main] Speech committed (node=Q08 role=MAIN len=849)
+2026-12-01T19:29:05.507Z D/SurveyVM [main] getEvalPrompt[Q08] -> len=1167
+2026-12-01T19:29:05.509Z D/LiteRtRepository [DefaultDispatcher-worker-5] [12] request start model='Gemma3n4B' prompt.len=3685 sha=2c12d649317de213 gateWaitMs=1
+2026-12-01T19:29:05.509Z D/LiteRtRepository [DefaultDispatcher-worker-5] [part=000] [12] PROMPT (FULL) sha=2c12d649317de213
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo la jibu: idadi ya juu ya magunia ya mavuno ambayo mhojiwa angekubali kupoteza ili kuvuna siku 20 mapema.
+Question: Tafadhali sikiza mfano huu: ikiwa ungeweza kuvuna mahindi siku 20 mapema, lakini mavuno yatapungua kidogo, ungekubali kupoteza magunia mangapi ya mavuno?
+Original answer: hilo ni swali zuri kwa sababu kuvuna mapema kuna faida kwangu
+ni kivuna siku ishirini mapema naweza kuuza wakati bei bado iko juu kabla wengine wote hawajaleta mahindi au sokoni
+pia mahindi anakaa shambani muda mfupi kwa hivyo kuna hatari ndogo ya wezi nyani au mvua kunyesha wakati wa kuvuna na kufanya mahindi kuoza
+pia naweza kutayarisha shamba m
+2026-12-01T19:29:05.509Z D/LiteRtRepository [DefaultDispatcher-worker-5] [part=001] apema kwa maharagwe au mboga lakini siwezi kukubali kupoteza mengi sana kwa sababu mahindi ndio chakula kikuu cha familia yangu katika msimu wa kawaida napata magunia kama kumi na nane kutoka ekari zangumbili nadhani kiwango cha juu ninachoweza kukubali kupoteza ni magunia mawili nikipoteza magunia mawili lakini nikavuna mapema bei nzuri inaweza kufidia hasara hilo lakini kama mapema nawe
+makana ni magunia matatu au zaidi basi haina faida kwangu na ningependa kusubiri na kuvuna wakati wa kawaida
+Answered followup pairs:
+2026-12-01T19:29:05.510Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:29:05.510Z D/LiteRtRepository [DefaultDispatcher-worker-3] [12] initializeIfNeeded ok initMs=1
+2026-12-01T19:29:05.511Z D/LiteRtLM [DefaultDispatcher-worker-5] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=12 hasText=true originalTextLen=3685 effectiveTextLen=3685 images=0 audioClips=0
+2026-12-01T19:29:05.511Z D/LiteRtLM [DefaultDispatcher-worker-5] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=12 len=3685 maxOutputTokens=64
+2026-12-01T19:29:05.515Z D/LiteRtLM [DefaultDispatcher-worker-5] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=12 dispatchMs=4
+2026-12-01T19:29:09.277Z W/LiteRtLM [Thread-249] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=12 ttftMs=3765 dispatchMs=4 postDispatchTtftMs=3761 requestToFirstOutputMs=3766
+2026-12-01T19:29:11.455Z W/LiteRtLM [Thread-267] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=12 ttftMs=3765 dispatchMs=4 postDispatchTtftMs=3761 totalMs=5944 callbacks=18 outputChars=56 cancelled=false error=false requestTotalMs=5945
+2026-12-01T19:29:11.455Z I/LiteRtLM [Thread-267] LiteRT completion: runId=12 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=56 callbacks=18
+2026-12-01T19:29:11.455Z D/LiteRtRepository [main] [12] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:29:11.455Z D/LiteRtRepository [main] [12] native cleanup safepoint
+2026-12-01T19:29:11.456Z I/AiViewModel [DefaultDispatcher-worker-2] run[2] done: phase=EVAL mode=EVAL_JSON score=91 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:29:11.457Z D/LiteRtRepository [DefaultDispatcher-worker-5] [12] Conversation reset completed after safepoint
+2026-12-01T19:29:11.457Z D/LiteRtRepository [DefaultDispatcher-worker-2] [part=000] [12] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=12 model='Gemma3n4B' reason=native-terminated
+totalMs=5949 inferenceMs=5947 firstTokenMs=3767
+logicalDone=true logicalDoneAt=182879712
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=3 lastEventMsAgo=2
+chunks=18 emittedChars=56 capturedAll=true out.len=56
+=== OUTPUT (FULL) ===
+{"score":91,"missing_points":[],"followup_needed":false}
+2026-12-01T19:29:18.361Z D/SurveyVM [main] push -> Q09, navSize=16, stackSize=16
+2026-12-01T19:29:18.367Z D/SurveyVM [main] hasTwoStepPrompt[Q09] -> true (eval=216, fu=241)
+2026-12-01T19:29:25.766Z D/AiScreen [main] Speech started (node=Q09 role=MAIN)
+2026-12-01T19:31:06.823Z D/SurveyVM [DefaultDispatcher-worker-7] addAudioRef -> q=Q09, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q09_d7e07b2e-6d2c-459b-9358-c647f4e35e02.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:31:06.890Z D/AiScreen [main] Speech committed (node=Q09 role=MAIN len=855)
+2026-12-01T19:31:13.007Z D/SurveyVM [main] getEvalPrompt[Q09] -> len=1145
+2026-12-01T19:31:13.009Z D/LiteRtRepository [DefaultDispatcher-worker-5] [13] request start model='Gemma3n4B' prompt.len=3663 sha=0c584e2a19a09407 gateWaitMs=0
+2026-12-01T19:31:13.009Z D/LiteRtRepository [DefaultDispatcher-worker-5] [part=000] [13] PROMPT (FULL) sha=0c584e2a19a09407
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo la jibu: idadi ya magunia ya mahindi yanayopotea kwa wadudu au magonjwa ambayo ingemfanya mhojiwa aamue kubadilisha mbegu.
+Question: Kama wadudu au magonjwa wanaharibu mahindi yako, ukipoteza magunia mangapi ndipo utaamua kubadilisha mbegu?
+Original answer: wadudu na magonjwa huu awapo kila wakati kwa hivyo sibadilishi mbegu yangu kwa sababu ya hasara ndogo kwa mfano kila msimu natarajia kupoteza labda gunia moja kwa sababu yafunza washina ugonjwa kidogo wa majani au mahindi machache kuoza hiyo ni kawaida na naikubali lakini nikiona mbegu ile ile inaharibiwa kila msimu na hasara inakuwa kubwa basi nitaanza kufikiria mbegu nying
+2026-12-01T19:31:13.009Z D/LiteRtRepository [DefaultDispatcher-worker-5] [part=001] ine
+huvuna magunia kama kumi na nane katika msimu mzuri kama wadudu au magonjwa yatanifanya nipoteze magunia manne au zaidi na hali hiyo ikatokea misimu miwili mfululizo basi nitaamua kubadilisha mbegu msimu moja mbaya peke yake unaweza kusababishwa na hali ya hewa kwa hivyo singelaumu mbegu lakini magunia manne ni mengi sana kwa sababu huo ni chakula cha familia yangu kwa karibu miezi miwili na pia ni pesa za karo ya shumel
+arekani na kuzaliwa kutokana na mbegu msimu mzuri
+Answered followup pairs:
+2026-12-01T19:31:13.009Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:31:13.010Z D/LiteRtRepository [DefaultDispatcher-worker-5] [13] initializeIfNeeded ok initMs=1
+2026-12-01T19:31:13.010Z D/LiteRtLM [DefaultDispatcher-worker-7] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=13 hasText=true originalTextLen=3663 effectiveTextLen=3663 images=0 audioClips=0
+2026-12-01T19:31:13.010Z D/LiteRtLM [DefaultDispatcher-worker-7] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=13 len=3663 maxOutputTokens=64
+2026-12-01T19:31:13.015Z D/LiteRtLM [DefaultDispatcher-worker-7] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=13 dispatchMs=5
+2026-12-01T19:31:20.660Z W/LiteRtLM [Thread-268] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=13 ttftMs=7650 dispatchMs=5 postDispatchTtftMs=7645 requestToFirstOutputMs=7650
+2026-12-01T19:31:25.306Z W/LiteRtLM [Thread-293] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=13 ttftMs=7650 dispatchMs=5 postDispatchTtftMs=7645 totalMs=12296 callbacks=25 outputChars=73 cancelled=false error=false requestTotalMs=12296
+2026-12-01T19:31:25.306Z I/LiteRtLM [Thread-293] LiteRT completion: runId=13 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=73 callbacks=25
+2026-12-01T19:31:25.307Z D/LiteRtRepository [main] [13] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:31:25.307Z D/LiteRtRepository [main] [13] native cleanup safepoint
+2026-12-01T19:31:25.309Z I/AiViewModel [DefaultDispatcher-worker-7] run[3] done: phase=EVAL mode=EVAL_JSON score=92 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:31:25.309Z D/LiteRtRepository [DefaultDispatcher-worker-5] [13] Conversation reset completed after safepoint
+2026-12-01T19:31:25.310Z D/LiteRtRepository [DefaultDispatcher-worker-7] [part=000] [13] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=13 model='Gemma3n4B' reason=native-terminated
+totalMs=12301 inferenceMs=12299 firstTokenMs=7650
+logicalDone=true logicalDoneAt=183013564
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=2 lastEventMsAgo=2
+chunks=25 emittedChars=73 capturedAll=true out.len=73
+=== OUTPUT (FULL) ===
+```json
+{"score": 92, "missing_points": [], "followup_needed": false}
+```
+2026-12-01T19:31:31.256Z D/SurveyVM [main] push -> Q10, navSize=17, stackSize=17
+2026-12-01T19:31:31.262Z D/SurveyVM [main] hasTwoStepPrompt[Q10] -> true (eval=257, fu=282)
+2026-12-01T19:31:38.580Z D/AiScreen [main] Speech started (node=Q10 role=MAIN)
+2026-12-01T19:33:50.464Z D/SurveyVM [DefaultDispatcher-worker-6] addAudioRef -> q=Q10, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q10_a20f77c3-ede7-48fc-82a0-9abef02ba649.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:33:50.538Z D/AiScreen [main] Speech committed (node=Q10 role=MAIN len=1033)
+2026-12-01T19:33:58.805Z D/SurveyVM [main] getEvalPrompt[Q10] -> len=1365
+2026-12-01T19:33:58.807Z D/LiteRtRepository [DefaultDispatcher-worker-7] [14] request start model='Gemma3n4B' prompt.len=3883 sha=9ecce44708649b77 gateWaitMs=1
+2026-12-01T19:33:58.807Z D/LiteRtRepository [DefaultDispatcher-worker-7] [part=000] [14] PROMPT (FULL) sha=9ecce44708649b77
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo la jibu: mambo ambayo mbegu mpya ya mahindi inahitaji kuwa nayo ili mhojiwa aache mbegu anayotumia sasa na atumie mpya, ikiwezekana na kigezo kimoja kinachopimika.
+Question: Kama kuna mbegu mpya ya mahindi, ingekuwa na mambo gani ili uache mbegu unayotumia sasa na utumie hiyo mpya?
+Original answer: ili niache mbegu yangu ya sasa mbegu mpya lazima iwe bora zaidi wazi wazi katika mambo kadhaa muhimu kwanza ni mavuno mbegu yangu ya sasa inanipa magunia kama tisa kwa ekari katika msimu mzuri mbegu mpya inapaswa kunipa angalau magunia kumi na moja au kumi na mawili kwa ekari lasivyo haina faida kubadilisha pili lazima istahimili uka
+2026-12-01T19:33:58.807Z D/LiteRtRepository [DefaultDispatcher-worker-7] [part=001] me kwasababu mvua hapa pili
+cha haitegemei lemesh kara haitegemei tena inapaswa kutoa mavuno ya kuridhisha hata kama mvua itakati kwa wiki mbili au tatu wakati wa kutoa mawa tatu inapaswa kukomaa haraka kidogo labda kwa miezi minne badala ya mitano ili niweze kupanda maharagwe baadae nne inapaswa kustahimili viwa vijeshi na ugonjwa wa mn ili niitumie pesa kidogo kwa dawa pia mahindi anapaswa kufunikwa vizuri juu ili maji na dumuzi wasingie nasbachistani na purchestani la rani na saliku mamamishani wanatukuzi amontani na pashinduduluipolududu la davagara mbili tuye kennelmi
+mapunje ziwenye upe nzito na nzuri kwa ugali kwa sababu hicho ndicho familia yangu inakula na ndicho wanunuzi wanataka
+Answered followup pairs:
+2026-12-01T19:33:58.807Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:33:58.807Z D/LiteRtRepository [DefaultDispatcher-worker-6] [14] initializeIfNeeded ok initMs=0
+2026-12-01T19:33:58.808Z D/LiteRtLM [DefaultDispatcher-worker-2] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=14 hasText=true originalTextLen=3883 effectiveTextLen=3883 images=0 audioClips=0
+2026-12-01T19:33:58.808Z D/LiteRtLM [DefaultDispatcher-worker-2] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=14 len=3883 maxOutputTokens=64
+2026-12-01T19:33:58.815Z D/LiteRtLM [DefaultDispatcher-worker-2] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=14 dispatchMs=7
+2026-12-01T19:34:05.993Z W/LiteRtLM [Thread-294] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=14 ttftMs=7185 dispatchMs=7 postDispatchTtftMs=7178 requestToFirstOutputMs=7185
+2026-12-01T19:34:09.959Z W/LiteRtLM [Thread-319] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=14 ttftMs=7185 dispatchMs=7 postDispatchTtftMs=7178 totalMs=11150 callbacks=25 outputChars=73 cancelled=false error=false requestTotalMs=11150
+2026-12-01T19:34:09.959Z I/LiteRtLM [Thread-319] LiteRT completion: runId=14 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=73 callbacks=25
+2026-12-01T19:34:09.959Z D/LiteRtRepository [main] [14] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:34:09.960Z D/LiteRtRepository [main] [14] native cleanup safepoint
+2026-12-01T19:34:09.961Z I/AiViewModel [DefaultDispatcher-worker-6] run[4] done: phase=EVAL mode=EVAL_JSON score=93 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:34:09.962Z D/LiteRtRepository [DefaultDispatcher-worker-5] [14] Conversation reset completed after safepoint
+2026-12-01T19:34:09.962Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=000] [14] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=14 model='Gemma3n4B' reason=native-terminated
+totalMs=11156 inferenceMs=11154 firstTokenMs=7186
+logicalDone=true logicalDoneAt=183178216
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=3 lastEventMsAgo=2
+chunks=25 emittedChars=73 capturedAll=true out.len=73
+=== OUTPUT (FULL) ===
+```json
+{"score": 93, "missing_points": [], "followup_needed": false}
+```
+2026-12-01T19:34:17.084Z D/SurveyVM [main] push -> Q11, navSize=18, stackSize=18
+2026-12-01T19:34:17.090Z D/SurveyVM [main] hasTwoStepPrompt[Q11] -> true (eval=784, fu=650)
+2026-12-01T19:34:24.426Z D/AiScreen [main] Speech started (node=Q11 role=MAIN)
+2026-12-01T19:36:20.062Z D/SurveyVM [DefaultDispatcher-worker-6] addAudioRef -> q=Q11, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q11_b0f03f03-25a0-4957-adbe-4223d70d0467.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:36:20.138Z D/AiScreen [main] Speech committed (node=Q11 role=MAIN len=688)
+2026-12-01T19:36:25.743Z D/SurveyVM [main] getEvalPrompt[Q11] -> len=1572
+2026-12-01T19:36:25.746Z D/LiteRtRepository [DefaultDispatcher-worker-2] [15] request start model='Gemma3n4B' prompt.len=4090 sha=7918e7cd7319932b gateWaitMs=1
+2026-12-01T19:36:25.746Z D/LiteRtRepository [DefaultDispatcher-worker-2] [part=000] [15] PROMPT (FULL) sha=7918e7cd7319932b
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo la jibu: idadi ya magunia, ambayo chini yake wewe na wakulima wengine eneo lenu mkivuna mahindi kidogo sana, mngeamua kubadilisha mbegu.
+Tambua idadi ya magunia iwe imeandikwa kwa tarakimu au kwa maneno. Kubali pia kiwango cha chini cha mavuno ambacho mhojiwa akifikia ataendelea kutumia mbegu hiyo, ikiwa kutokana na kauli hiyo ni wazi kuwa angebadilisha mbegu akivuna chini ya kiwango hicho.
+Ikiwa idadi ya magunia haijatajwa katika jibu au historia, missing_points iwe ["idadi ya magunia"] na followup_needed iwe true.
+Ikiwa idadi imetajwa lakini haieleweki ni lini mhojiwa angeendelea kutumia au kubadilisha mbegu, taja utata huo k
+2026-12-01T19:36:25.746Z D/LiteRtRepository [DefaultDispatcher-worker-2] [part=001] atika missing_points na weka followup_needed kuwa true.
+Question: Kama wewe na wakulima wengine eneo lenu mmevuna mahindi kidogo sana, ukivuna chini ya magunia mangapi ndio utaamua kubadilisha mbegu?
+Original answer: kwa kuwa wanawake wa wanayotumia mbegu tofauti wamepata mavuno mabaya basi na jua ni mvua na sikimbilii kulaumu mbegu yangu
+mamini katika msimu huo huo mbaya basi nitafikiria kubadilisha kwenye ekari zangu mbili kwa kawaida napata magunia kama kumi na nane katika msimu mbaya kama kila mtu anateseka naweza kukubali kupata labda magunia kumi au kumi na moja kwa sababu na jua ulikuwa mwaka mgumu lakini mavuno yangu yakishuka chini ya magunia manane basi nitamua kubadilisha mbegu chini ya magunia manane inamaanisha siwezi hatakulisha familia laxu
+mamini na mbili ya yangu hadi mavuno ya jayo na itabidi ninunue ungar dukani ambayo ni gali sana kwa hivyo magunia manane ndio kikomochangu
+Answered followup pairs:
+2026-12-01T19:36:25.748Z D/LiteRtLM [DefaultDispatcher-worker-6] Warm Engine retained; rebuilding Conversation only: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:36:25.750Z D/LiteRtLM [DefaultDispatcher-worker-6] Warm Conversation reconfiguration completed: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' took=2ms totalMs=2
+2026-12-01T19:36:25.759Z D/LiteRtRepository [DefaultDispatcher-worker-6] [15] initializeIfNeeded ok initMs=13
+2026-12-01T19:36:25.759Z D/LiteRtLM [DefaultDispatcher-worker-6] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=15 hasText=true originalTextLen=4090 effectiveTextLen=4090 images=0 audioClips=0
+2026-12-01T19:36:25.759Z D/LiteRtLM [DefaultDispatcher-worker-6] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=15 len=4090 maxOutputTokens=64
+2026-12-01T19:36:25.764Z D/LiteRtLM [DefaultDispatcher-worker-6] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=15 dispatchMs=5
+2026-12-01T19:36:33.588Z W/LiteRtLM [Thread-320] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=15 ttftMs=7829 dispatchMs=5 postDispatchTtftMs=7824 requestToFirstOutputMs=7829
+2026-12-01T19:36:38.207Z W/LiteRtLM [Thread-347] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=15 ttftMs=7829 dispatchMs=5 postDispatchTtftMs=7824 totalMs=12448 callbacks=27 outputChars=78 cancelled=false error=false requestTotalMs=12448
+2026-12-01T19:36:38.207Z I/LiteRtLM [Thread-347] LiteRT completion: runId=15 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=78 callbacks=27
+2026-12-01T19:36:38.208Z D/LiteRtRepository [main] [15] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:36:38.208Z D/LiteRtRepository [main] [15] native cleanup safepoint
+2026-12-01T19:36:38.209Z I/AiViewModel [DefaultDispatcher-worker-6] run[5] done: phase=EVAL mode=EVAL_JSON score=75 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:36:38.209Z D/SurveyVM [DefaultDispatcher-worker-6] getFollowupPrompt[Q11] -> len=1503 evalLen=78
+2026-12-01T19:36:38.211Z D/LiteRtRepository [DefaultDispatcher-worker-6] [15] Conversation reset completed after safepoint
+2026-12-01T19:36:38.212Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=000] [15] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=15 model='Gemma3n4B' reason=native-terminated
+totalMs=12465 inferenceMs=12452 firstTokenMs=7832
+logicalDone=true logicalDoneAt=183326464
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=4 lastEventMsAgo=3
+chunks=27 emittedChars=78 capturedAll=true out.len=78
+=== OUTPUT (FULL) ===
+{"score": 75, "missing_points": ["idadi ya magunia"], "followup_needed": true}
+2026-12-01T19:36:38.212Z D/LiteRtRepository [DefaultDispatcher-worker-3] [16] request start model='Gemma3n4B' prompt.len=2465 sha=2e20d615e0d67a46 gateWaitMs=1
+2026-12-01T19:36:38.212Z D/LiteRtRepository [DefaultDispatcher-worker-3] [part=000] [16] PROMPT (FULL) sha=2e20d615e0d67a46
+Evaluate only the original survey target using all supplied answers.
+Uliza swali moja tu la Kiswahili, fupi na la mazungumzo ya kawaida kwa mhojiwa. Uliza moja kwa moja taarifa moja tu ambayo imeorodheshwa kuwa inakosekana katika EVAL_JSON. Tumia Lengo la jibu, jibu la awali na majibu ya ufuatiliaji yaliyopo kwa muktadha pekee. Usirudie au kufafanua tena swali lote la awali, wala usiulize taarifa ambayo tayari imetolewa. Tumia sentensi moja rahisi; usieleze kwa nini taarifa inahitajika, usitumie maneno ya kujaza kama "ili kujua" au "ili kuelewa", na usirudie nomino, dhana au kifungu bila sababu. Usiongeze malengo mapya, usibuni ukweli, wala usikisie jibu linalokosekana. Usichanganye taarifa nyingi zisizohusiana katika sentensi ndefu. Toa swali pekee kwenye mstari mmoja; hakuna JSON, alama, uchambuzi, lebo au nukuu.
+Liwe fupi, la moja kwa moja na lenye jambo moja tu.
+Swali moja la Kiswahili (Swahili), fupi, la mazungumzo na sentensi moja tu.
+INPUT:
+Fuata EVAL_JSON na zingatia jibu la awali na majibu ya ufuatiliaji.
+Ikiwa idadi ya magunia haijatajwa, uliza moja kwa moja kwa nafsi ya pili idadi ya magunia ya mahindi ambayo akivuna chini yake ataamua kubadilisha mbegu. Mfano: Ukivuna chini ya magunia mangapi, utaamua kubadilisha mbegu?
+Ikiwa idadi imetajwa lakini uamuzi hauko wazi, uliza tu kama atabadilisha mbegu akivuna chini ya idadi hiyo.
+Usiulize tena idadi iliyotajwa, wala usiulize nani anayefanya uamuzi. Usiulize kuhusu kuzungumza, kujadili au kufikiria kubadilisha mbegu.
+Question: Kama wewe na wakulima wengine eneo lenu mmevuna mahindi kidogo sana, ukivuna chini ya magunia mangapi ndio utaamua kubadilisha mbegu?
+Original answer: kwa kuwa wanawake wa wanayotumia mbegu tofauti wamepata mavuno mabaya basi na jua ni mvua na sikimbilii kulaumu mbegu yangu
+mamini katika msimu huo huo mbaya basi nitafikiria kubadilisha kwenye ekari zangu mbili kwa kawaida napata magunia kama kumi na nane katika msimu mbaya kama kila mtu anateseka naweza kukubali kupata labda magunia kumi au kumi na moja kwa sababu na jua ulikuwa mwaka mgumu lakini mavuno yangu yakishuka chini ya magunia manane basi nitamua kubadilisha mbegu chini ya magunia manane inamaanisha siwezi hatakulisha familia laxu
+mamini na mbili ya yangu hadi mavuno ya jayo na itabidi ninunue ungar dukani ambayo ni gali sana kwa hivyo magunia manane ndio kikomochangu
+Answered followup pairs: 
+EVAL_JSON: {"score": 75, "missing_points": ["idadi ya magunia"], "followup_needed": true}
+2026-12-01T19:36:38.212Z D/LiteRtLM [DefaultDispatcher-worker-7] Warm Engine retained; rebuilding Conversation only: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:36:38.216Z D/LiteRtLM [DefaultDispatcher-worker-7] Warm Conversation reconfiguration completed: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' took=4ms totalMs=4
+2026-12-01T19:36:38.221Z D/LiteRtRepository [DefaultDispatcher-worker-7] [16] initializeIfNeeded ok initMs=9
+2026-12-01T19:36:38.221Z D/LiteRtLM [DefaultDispatcher-worker-7] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=16 hasText=true originalTextLen=2465 effectiveTextLen=2465 images=0 audioClips=0
+2026-12-01T19:36:38.221Z D/LiteRtLM [DefaultDispatcher-worker-7] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=16 len=2465 maxOutputTokens=64
+2026-12-01T19:36:38.224Z D/LiteRtLM [DefaultDispatcher-worker-7] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=16 dispatchMs=3
+2026-12-01T19:36:41.632Z W/LiteRtLM [Thread-348] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=16 ttftMs=3411 dispatchMs=3 postDispatchTtftMs=3408 requestToFirstOutputMs=3411
+2026-12-01T19:36:44.653Z W/LiteRtLM [Thread-369] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=16 ttftMs=3411 dispatchMs=3 postDispatchTtftMs=3408 totalMs=6432 callbacks=21 outputChars=67 cancelled=false error=false requestTotalMs=6432
+2026-12-01T19:36:44.654Z I/LiteRtLM [Thread-369] LiteRT completion: runId=16 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=67 callbacks=21
+2026-12-01T19:36:44.654Z D/LiteRtRepository [main] [16] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:36:44.654Z D/LiteRtRepository [main] [16] native cleanup safepoint
+2026-12-01T19:36:44.656Z D/LiteRtRepository [DefaultDispatcher-worker-5] [16] Conversation reset completed after safepoint
+2026-12-01T19:36:44.656Z D/LiteRtRepository [DefaultDispatcher-worker-5] [part=000] [16] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=16 model='Gemma3n4B' reason=native-terminated
+totalMs=6445 inferenceMs=6435 firstTokenMs=3411
+logicalDone=true logicalDoneAt=183332911
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=3 lastEventMsAgo=2
+chunks=21 emittedChars=67 capturedAll=true out.len=67
+=== OUTPUT (FULL) ===
+Ukivuna chini ya magunia mangapi ndio utamtumbia kubadilisha mbegu?
+2026-12-01T19:36:44.657Z I/AiViewModel [DefaultDispatcher-worker-7] run[6] done: phase=FOLLOWUP mode=FOLLOWUP_JSON_OR_TEXT score=null FU0.len=67 FU0.sha16=6796b757865c36bd commit=false err=<none>
+2026-12-01T19:37:12.521Z D/AiScreen [main] Speech started (node=Q11 role=FOLLOWUP)
+2026-12-01T19:37:34.261Z D/SurveyVM [DefaultDispatcher-worker-5] addAudioRef -> q=Q11, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q11_ea6e59c3-4a3f-40f2-a525-c1865e605e5a.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:37:34.308Z D/AiScreen [main] Speech committed (node=Q11 role=FOLLOWUP len=77)
+2026-12-01T19:37:41.727Z D/SurveyVM [main] getEvalPrompt[Q11] -> len=1740
+2026-12-01T19:37:41.729Z D/LiteRtRepository [DefaultDispatcher-worker-3] [17] request start model='Gemma3n4B' prompt.len=4259 sha=a0f8f9562813384d gateWaitMs=1
+2026-12-01T19:37:41.729Z D/LiteRtRepository [DefaultDispatcher-worker-3] [part=000] [17] PROMPT (FULL) sha=a0f8f9562813384d
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo la jibu: idadi ya magunia, ambayo chini yake wewe na wakulima wengine eneo lenu mkivuna mahindi kidogo sana, mngeamua kubadilisha mbegu.
+Tambua idadi ya magunia iwe imeandikwa kwa tarakimu au kwa maneno. Kubali pia kiwango cha chini cha mavuno ambacho mhojiwa akifikia ataendelea kutumia mbegu hiyo, ikiwa kutokana na kauli hiyo ni wazi kuwa angebadilisha mbegu akivuna chini ya kiwango hicho.
+Ikiwa idadi ya magunia haijatajwa katika jibu au historia, missing_points iwe ["idadi ya magunia"] na followup_needed iwe true.
+Ikiwa idadi imetajwa lakini haieleweki ni lini mhojiwa angeendelea kutumia au kubadilisha mbegu, taja utata huo k
+2026-12-01T19:37:41.729Z D/LiteRtRepository [DefaultDispatcher-worker-3] [part=001] atika missing_points na weka followup_needed kuwa true.
+Question: Kama wewe na wakulima wengine eneo lenu mmevuna mahindi kidogo sana, ukivuna chini ya magunia mangapi ndio utaamua kubadilisha mbegu?
+Original answer: kwa kuwa wanawake wa wanayotumia mbegu tofauti wamepata mavuno mabaya basi na jua ni mvua na sikimbilii kulaumu mbegu yangu
+mamini katika msimu huo huo mbaya basi nitafikiria kubadilisha kwenye ekari zangu mbili kwa kawaida napata magunia kama kumi na nane katika msimu mbaya kama kila mtu anateseka naweza kukubali kupata labda magunia kumi au kumi na moja kwa sababu na jua ulikuwa mwaka mgumu lakini mavuno yangu yakishuka chini ya magunia manane basi nitamua kubadilisha mbegu chini ya magunia manane inamaanisha siwezi hatakulisha familia laxu
+mamini na mbili ya yangu hadi mavuno ya jayo na itabidi ninunue ungar dukani ambayo ni gali sana kwa hivyo magunia manane ndio kikomochangu
+Answered followup pairs: Follow-up 1: Ukivuna chini ya magunia mangapi ndio utamtumbia kubadilisha mbegu?
+Answer 1: chini ya magunia manane ni kivuna chini ya magunia manane nitabadilisha mbegu
+2026-12-01T19:37:41.730Z D/LiteRtLM [DefaultDispatcher-worker-6] Warm Engine retained; rebuilding Conversation only: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:37:41.733Z D/LiteRtLM [DefaultDispatcher-worker-6] Warm Conversation reconfiguration completed: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' took=3ms totalMs=3
+2026-12-01T19:37:41.739Z D/LiteRtRepository [DefaultDispatcher-worker-6] [17] initializeIfNeeded ok initMs=10
+2026-12-01T19:37:41.740Z D/LiteRtLM [DefaultDispatcher-worker-5] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=17 hasText=true originalTextLen=4259 effectiveTextLen=4259 images=0 audioClips=0
+2026-12-01T19:37:41.740Z D/LiteRtLM [DefaultDispatcher-worker-5] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=17 len=4259 maxOutputTokens=64
+2026-12-01T19:37:41.745Z D/LiteRtLM [DefaultDispatcher-worker-5] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=17 dispatchMs=5
+2026-12-01T19:37:49.374Z W/LiteRtLM [Thread-370] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=17 ttftMs=7634 dispatchMs=5 postDispatchTtftMs=7629 requestToFirstOutputMs=7634
+2026-12-01T19:37:52.386Z W/LiteRtLM [Thread-388] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=17 ttftMs=7634 dispatchMs=5 postDispatchTtftMs=7629 totalMs=10646 callbacks=18 outputChars=56 cancelled=false error=false requestTotalMs=10646
+2026-12-01T19:37:52.387Z I/LiteRtLM [Thread-388] LiteRT completion: runId=17 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=56 callbacks=18
+2026-12-01T19:37:52.387Z D/LiteRtRepository [main] [17] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:37:52.387Z D/LiteRtRepository [main] [17] native cleanup safepoint
+2026-12-01T19:37:52.388Z I/AiViewModel [DefaultDispatcher-worker-7] run[7] done: phase=EVAL mode=EVAL_JSON score=90 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:37:52.389Z D/LiteRtRepository [DefaultDispatcher-worker-6] [17] Conversation reset completed after safepoint
+2026-12-01T19:37:52.389Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=000] [17] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=17 model='Gemma3n4B' reason=native-terminated
+totalMs=10661 inferenceMs=10650 firstTokenMs=7635
+logicalDone=true logicalDoneAt=183400644
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=3 lastEventMsAgo=2
+chunks=18 emittedChars=56 capturedAll=true out.len=56
+=== OUTPUT (FULL) ===
+{"score":90,"missing_points":[],"followup_needed":false}
+2026-12-01T19:38:07.720Z D/SurveyVM [main] push -> Q12, navSize=19, stackSize=19
+2026-12-01T19:38:07.727Z D/SurveyVM [main] hasTwoStepPrompt[Q12] -> true (eval=348, fu=259)
+2026-12-01T19:38:15.002Z D/AiScreen [main] Speech started (node=Q12 role=MAIN)
+2026-12-01T19:40:18.538Z D/SurveyVM [DefaultDispatcher-worker-6] addAudioRef -> q=Q12, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q12_a72acd3b-c665-4dbc-8d72-7b00d38eb608.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:40:18.612Z D/AiScreen [main] Speech committed (node=Q12 role=MAIN len=1400)
+2026-12-01T19:40:26.008Z D/SurveyVM [main] getEvalPrompt[Q12] -> len=1842
+2026-12-01T19:40:26.009Z D/LiteRtRepository [DefaultDispatcher-worker-6] [18] request start model='Gemma3n4B' prompt.len=4360 sha=6185b0f58fbfc117 gateWaitMs=0
+2026-12-01T19:40:26.009Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=000] [18] PROMPT (FULL) sha=6185b0f58fbfc117
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo la jibu: hatua ya ukuaji wa mahindi (kwa mfano yakiwa madogo, yakitoa maua, yakianza kuzaa, au hatua nyingine) inayoathiriwa zaidi na ukame.
+Ikiwa jibu linataja wakati mvua zilipokatika bila kutaja hatua ya ukuaji wa mahindi, hatua hiyo bado haijajibiwa.
+Question: Ukame huharibu mahindi yako zaidi wakati gani? Kwa mfano, yakiwa madogo, yakitoa maua, yakianza kuzaa, au wakati gani mwingine?
+Original answer: kwa uzoefu wangu ukame huharibu mahindi yangu zaidi wakati yanatoa maua yaani wakati vishungi vinatoka juu na nywele zinatoka kwenye mahindi machanga mvua ikikatika wakati huo hata kwa wiki mbili nywele hukauka kabla cha vua 
+2026-12-01T19:40:26.009Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=001] haijanguka juu yake na kisha mahindi hayajai punje unakucha mahindi makubwa kwa nje lakini ukiafungua yana punje chache tu au punje ziko chini peke yake
+wapo ndipo nimepoteza zaidi karibu misimu mitatu iliyopita mvua ilikatika wakati mahindi yalikuwa yanatoa maua na nilivu na magunia tisa tubadala ya kumi na nane mimea ikiwa michanga ukame pia huyadhili lakini mvua ikirudi hupona na mahindi akiwa yameshaanza kujaa punje ukame hufanya punje kuwa ndogo kidogo lakini hasara sikubwa hivyo kwa hivyo wakati wakutoa maua ndio wakati mbaya zaidi kwa uame
+za kundi muhimu wanavadhi na mvua tulipo kwenda la pili mahali ya kuningani na mvua tulipada na kapungu mvua tulipo kwenda na pili mimi msimipingu na pilipo kwenda na pili msimilimilimilimilimili nyingine na nndwin aliyinujua waprotestajuane na mamakuliano na mamalini na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamakuliano na mamak
+Answered followup pairs:
+2026-12-01T19:40:26.010Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:40:26.010Z D/LiteRtRepository [DefaultDispatcher-worker-7] [18] initializeIfNeeded ok initMs=1
+2026-12-01T19:40:26.010Z D/LiteRtLM [DefaultDispatcher-worker-7] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=18 hasText=true originalTextLen=4360 effectiveTextLen=4360 images=0 audioClips=0
+2026-12-01T19:40:26.010Z D/LiteRtLM [DefaultDispatcher-worker-7] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=18 len=4360 maxOutputTokens=64
+2026-12-01T19:40:26.016Z D/LiteRtLM [DefaultDispatcher-worker-7] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=18 dispatchMs=6
+2026-12-01T19:40:32.936Z W/LiteRtLM [Thread-389] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=18 ttftMs=6925 dispatchMs=6 postDispatchTtftMs=6919 requestToFirstOutputMs=6925
+2026-12-01T19:40:35.845Z W/LiteRtLM [Thread-407] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=18 ttftMs=6925 dispatchMs=6 postDispatchTtftMs=6919 totalMs=9835 callbacks=18 outputChars=56 cancelled=false error=false requestTotalMs=9835
+2026-12-01T19:40:35.845Z I/LiteRtLM [Thread-407] LiteRT completion: runId=18 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=56 callbacks=18
+2026-12-01T19:40:35.845Z D/LiteRtRepository [main] [18] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:40:35.846Z D/LiteRtRepository [main] [18] native cleanup safepoint
+2026-12-01T19:40:35.846Z I/AiViewModel [DefaultDispatcher-worker-7] run[8] done: phase=EVAL mode=EVAL_JSON score=91 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:40:35.847Z D/LiteRtRepository [DefaultDispatcher-worker-6] [18] Conversation reset completed after safepoint
+2026-12-01T19:40:35.848Z D/LiteRtRepository [DefaultDispatcher-worker-5] [part=000] [18] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=18 model='Gemma3n4B' reason=native-terminated
+totalMs=9838 inferenceMs=9837 firstTokenMs=6927
+logicalDone=true logicalDoneAt=183564102
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=2 lastEventMsAgo=2
+chunks=18 emittedChars=56 capturedAll=true out.len=56
+=== OUTPUT (FULL) ===
+{"score":91,"missing_points":[],"followup_needed":false}
+2026-12-01T19:40:44.205Z D/SurveyVM [main] push -> Q13, navSize=20, stackSize=20
+2026-12-01T19:40:44.209Z D/SurveyVM [main] hasTwoStepPrompt[Q13] -> true (eval=781, fu=234)
+2026-12-01T19:40:51.521Z D/AiScreen [main] Speech started (node=Q13 role=MAIN)
+2026-12-01T19:42:46.401Z D/SurveyVM [DefaultDispatcher-worker-7] addAudioRef -> q=Q13, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q13_058f4b45-550f-4ac2-8482-079960dc784d.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:42:46.484Z D/AiScreen [main] Speech committed (node=Q13 role=MAIN len=864)
+2026-12-01T19:42:53.461Z D/SurveyVM [main] getEvalPrompt[Q13] -> len=1882
+2026-12-01T19:42:53.463Z D/LiteRtRepository [DefaultDispatcher-worker-6] [19] request start model='Gemma3n4B' prompt.len=4401 sha=b265ea26b3831439 gateWaitMs=1
+2026-12-01T19:42:53.463Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=000] [19] PROMPT (FULL) sha=b265ea26b3831439
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo: Tathmini jinsi mkulima anavyoamua kugawa mahindi baada ya mavuno.
+
+Angalia jibu la awali na majibu yote ya ufuatiliaji.
+Tambua sababu za kutenga mahindi kwa chakula, mifugo, kuuza au matumizi mengine yanayotajwa.
+
+Usihesabu taarifa iliyotolewa kuwa inakosekana.
+Usidai kiasi halisi ikiwa sababu za ugawaji zimeelezwa wazi.
+Ikiwa jibu la awali pamoja na majibu ya ufuatiliaji bado hayajaeleza kigezo cha uamuzi vya kutosha, rudisha score 1-89, missing_points=["allocation_decision_criterion"], followup_needed=true.
+Usiweke maelezo ya Kiswahili au majina ya matumizi ya mahindi katika missing_points.
+Ikiwa jibu linatosha, rudisha scor
+2026-12-01T19:42:53.463Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=001] e 90-100, missing_points=[], followup_needed=false.
+
+Question: Baada ya kuvuna, unagawanya mahindi yako vipi? Kwa mfano unaamuaje kiasi cha kutumia kwa chakula, mifugo, kuuza, au matumizi mengine?
+Original answer: baada ya kuvuna jambo la kwanza ninalofanya ni kuweka kando mahindi ya kutosha kwa familia yangu kula hadi mavuno ya jayo
+tuko watu sita nyumbani na tunatumia kama gunia moja kila mwezi kwa ugali na githari kwa hivyo naweka magunia kama saba au manane kwa chakula
+naamua hivyo kwa kuhesabu miezi hadi mavuno ya jayo nanaongeza gunia moja zaidi ikiwa msimu ujao utakuwa mbaya kisha naweka magunia kama mawili kwa mifugo yangu na yachanganya na vyakula vingine vyakuku na wakati mwingine ngombe hasa wakati wakiangazi ambapo nyasi ni chache baada ya hapo kinachobaki nauza kwa kawaida ni magunia kama saba au manane kiasi ninachouza pia kinategemea pesa tunazo hivyo
+ni kainilitaji wakati huo kama karo ya shule mwezi januari au kulipa mkopo na kama bei iko chini sana naweka akiba ya mengine na kuuza baadae bei ikipanda pia natoa kidogo kwa jamaa zangu na kanisani
+Answered followup pairs: 
+Required component catalog:
+- allocation_decision_criterion: Kigezo au sababu inayotumiwa kuamua jinsi ya kugawa mahindi baada ya mavuno
+2026-12-01T19:42:53.464Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:42:53.465Z D/LiteRtRepository [DefaultDispatcher-worker-7] [19] initializeIfNeeded ok initMs=2
+2026-12-01T19:42:53.465Z D/LiteRtLM [DefaultDispatcher-worker-7] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=19 hasText=true originalTextLen=4401 effectiveTextLen=4401 images=0 audioClips=0
+2026-12-01T19:42:53.465Z D/LiteRtLM [DefaultDispatcher-worker-7] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=19 len=4401 maxOutputTokens=64
+2026-12-01T19:42:53.470Z D/LiteRtLM [DefaultDispatcher-worker-7] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=19 dispatchMs=5
+2026-12-01T19:43:00.591Z W/LiteRtLM [Thread-408] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=19 ttftMs=7126 dispatchMs=5 postDispatchTtftMs=7121 requestToFirstOutputMs=7126
+2026-12-01T19:43:03.823Z W/LiteRtLM [Thread-428] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=19 ttftMs=7126 dispatchMs=5 postDispatchTtftMs=7121 totalMs=10358 callbacks=20 outputChars=59 cancelled=false error=false requestTotalMs=10358
+2026-12-01T19:43:03.823Z I/LiteRtLM [Thread-428] LiteRT completion: runId=19 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=59 callbacks=20
+2026-12-01T19:43:03.824Z D/LiteRtRepository [main] [19] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:43:03.824Z D/LiteRtRepository [main] [19] native cleanup safepoint
+2026-12-01T19:43:03.825Z I/AiViewModel [DefaultDispatcher-worker-7] run[9] done: phase=EVAL mode=EVAL_JSON score=95 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:43:03.829Z D/LiteRtRepository [DefaultDispatcher-worker-5] [19] Conversation reset completed after safepoint
+2026-12-01T19:43:03.829Z D/LiteRtRepository [DefaultDispatcher-worker-5] [part=000] [19] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=19 model='Gemma3n4B' reason=native-terminated
+totalMs=10367 inferenceMs=10364 firstTokenMs=7127
+logicalDone=true logicalDoneAt=183712081
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=6 lastEventMsAgo=5
+chunks=20 emittedChars=59 capturedAll=true out.len=59
+=== OUTPUT (FULL) ===
+{"score": 95, "missing_points":[], "followup_needed":false}
+2026-12-01T19:43:11.621Z D/SurveyVM [main] push -> Q14a, navSize=21, stackSize=21
+2026-12-01T19:43:11.627Z D/SurveyVM [main] hasTwoStepPrompt[Q14a] -> false (eval=0, fu=0)
+2026-12-01T19:43:21.016Z D/SurveyVM [main] push -> Q14b, navSize=22, stackSize=22
+2026-12-01T19:43:21.031Z D/SurveyVM [main] hasTwoStepPrompt[Q14b] -> true (eval=150, fu=175)
+2026-12-01T19:43:28.270Z D/AiScreen [main] Speech started (node=Q14b role=MAIN)
+2026-12-01T19:45:42.408Z D/SurveyVM [DefaultDispatcher-worker-2] addAudioRef -> q=Q14b, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q14b_0df71aef-d20e-478a-8980-ef5445219157.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:45:42.481Z D/AiScreen [main] Speech committed (node=Q14b role=MAIN len=893)
+2026-12-01T19:45:47.873Z D/SurveyVM [main] getEvalPrompt[Q14b] -> len=1193
+2026-12-01T19:45:47.875Z D/LiteRtRepository [DefaultDispatcher-worker-1] [20] request start model='Gemma3n4B' prompt.len=3712 sha=0f881df35babf429 gateWaitMs=1
+2026-12-01T19:45:47.875Z D/LiteRtRepository [DefaultDispatcher-worker-1] [part=000] [20] PROMPT (FULL) sha=0f881df35babf429
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo la jibu: mifugo inayolishwa mahindi meupe na mara ngapi.
+Question: Ni wanyama gani unawalisha mahindi meupe, na mara ngapi?
+Original answer: ndio nalisha baadhi ya wanyama wangu mahindi meupe zaidi mikuku wangu nina kuku wakienyeji kama thelathini na nawapa mahindi kila siku asubuhi na jioni wakati mwingine na wapa punja nzima na wakati mwingine na yasaga na kuyachanganya na mabaki ya chakula na sukuma wiki kidogo hii huwasaidia kutaga mayai zaidi pia nalisha ngombe wangu wawili wa maziwa mahindi la kiwetea laukata
+lakini si kila siku. Nawapa mahindi zaidi wakati wa kiangazi kuanzia january hadi machi hivi ambapo hakuna nyasi n
+2026-12-01T19:45:47.875Z D/LiteRtRepository [DefaultDispatcher-worker-1] [part=001] a majani yana pia ya kutosha wakati huo nakanganya pumba ya mahindi na wakati mwingine mahindi aliyosagwa na chakula changombe wa maziwa na nawapa mara tatu au nne kwa wiki pia choppedespuntiedaire jammavucha na majani mabichi ya ma pureba ya kuvuna kamalishi mbuzi si wapi mahindi mengi labda mara moja moja tukukiwa na punja co bosjanicuquda net William
+ karibu na kuharibika ambazo hatuwezi kula.
+Answered followup pairs: 
+Required component catalog:
+- animals: Mifugo inayolishwa mahindi meupe
+- feeding_frequency: Mara ngapi mahindi meupe hulishwa
+2026-12-01T19:45:47.876Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:45:47.876Z D/LiteRtRepository [DefaultDispatcher-worker-1] [20] initializeIfNeeded ok initMs=1
+2026-12-01T19:45:47.876Z D/LiteRtLM [DefaultDispatcher-worker-1] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=20 hasText=true originalTextLen=3712 effectiveTextLen=3712 images=0 audioClips=0
+2026-12-01T19:45:47.876Z D/LiteRtLM [DefaultDispatcher-worker-1] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=20 len=3712 maxOutputTokens=64
+2026-12-01T19:45:47.883Z D/LiteRtLM [DefaultDispatcher-worker-1] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=20 dispatchMs=7
+2026-12-01T19:45:56.329Z W/LiteRtLM [Thread-429] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=20 ttftMs=8453 dispatchMs=7 postDispatchTtftMs=8446 requestToFirstOutputMs=8453
+2026-12-01T19:46:00.880Z W/LiteRtLM [Thread-454] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=20 ttftMs=8453 dispatchMs=7 postDispatchTtftMs=8446 totalMs=13004 callbacks=25 outputChars=73 cancelled=false error=false requestTotalMs=13004
+2026-12-01T19:46:00.880Z I/LiteRtLM [Thread-454] LiteRT completion: runId=20 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=73 callbacks=25
+2026-12-01T19:46:00.881Z D/LiteRtRepository [main] [20] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:46:00.881Z D/LiteRtRepository [main] [20] native cleanup safepoint
+2026-12-01T19:46:00.883Z I/AiViewModel [DefaultDispatcher-worker-1] run[10] done: phase=EVAL mode=EVAL_JSON score=92 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:46:00.885Z D/LiteRtRepository [DefaultDispatcher-worker-6] [20] Conversation reset completed after safepoint
+2026-12-01T19:46:00.885Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=000] [20] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=20 model='Gemma3n4B' reason=native-terminated
+totalMs=13011 inferenceMs=13009 firstTokenMs=8455
+logicalDone=true logicalDoneAt=183889138
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=4 lastEventMsAgo=4
+chunks=25 emittedChars=73 capturedAll=true out.len=73
+=== OUTPUT (FULL) ===
+```json
+{"score": 92, "missing_points": [], "followup_needed": false}
+```
+2026-12-01T19:46:06.503Z D/SurveyVM [main] push -> Q15, navSize=23, stackSize=23
+2026-12-01T19:46:06.505Z D/SurveyVM [main] hasTwoStepPrompt[Q15] -> true (eval=167, fu=192)
+2026-12-01T19:46:13.875Z D/AiScreen [main] Speech started (node=Q15 role=MAIN)
+2026-12-01T19:47:56.242Z D/SurveyVM [DefaultDispatcher-worker-6] addAudioRef -> q=Q15, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q15_019e5410-3d60-48f3-8a11-23f464278da1.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:47:56.330Z D/AiScreen [main] Speech committed (node=Q15 role=MAIN len=826)
+2026-12-01T19:48:02.345Z D/SurveyVM [main] getEvalPrompt[Q15] -> len=1188
+2026-12-01T19:48:02.347Z D/LiteRtRepository [DefaultDispatcher-worker-1] [21] request start model='Gemma3n4B' prompt.len=3707 sha=4e261252d7061bfe gateWaitMs=1
+2026-12-01T19:48:02.347Z D/LiteRtRepository [DefaultDispatcher-worker-1] [part=000] [21] PROMPT (FULL) sha=4e261252d7061bfe
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo la jibu: chanzo cha kawaida cha mbegu na sababu ya kuchagua chanzo hicho.
+Question: Kwa kawaida unapata mbegu za mahindi meupe wapi, na kwa nini unapenda kupata mbegu hapo?
+Original answer: kwa kawaida na nunua mbegu za mahindi meupe kutoka duka la pembejeo za kilimo yaani agrovat mjini ghatundu
+ni duka ambalo nimelitumia kwa miaka mingi na mwenye duka ananijua vizuri napenda kununua hapo kwa sababu kadhaa
+kwanza naamini mbegu ni halisi kwa sababu wanazipata moja kwa moja kutoka kampuni ya mbegu na ziko kwenye pakiti zilizofungwa zenye lebo ya udhibitisho kumekuwa na mbegu bandia sokoni na baadhi ya majirani zangu walinunua mbe
+2026-12-01T19:48:02.347Z D/LiteRtRepository [DefaultDispatcher-worker-1] [part=001] gu kwa watu wa barabarani na mbegu hizo hazikuota pili agrovat iko karibu na nyumbani kwangu napanda boda boda kwa dakika kama kumi na tano tu
+tatu mwenye duka hunipa ushauri kuhusu mbolea ya kutumia jinsi ya kupanda na dawa za kutumia kwa viwavijeshi wakati mwingine pia ananiruhusu kulipa sehemu ya pesa baadaye ninapokosa pesa wakati wakupanda ndiyo sababu naendelea kurudi pale
+Answered followup pairs: 
+Required component catalog:
+- seed_source: Chanzo cha kawaida cha mbegu za mahindi meupe
+- source_reason: Sababu ya kupendelea chanzo hicho
+2026-12-01T19:48:02.348Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:48:02.348Z D/LiteRtRepository [DefaultDispatcher-worker-6] [21] initializeIfNeeded ok initMs=1
+2026-12-01T19:48:02.348Z D/LiteRtLM [DefaultDispatcher-worker-6] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=21 hasText=true originalTextLen=3707 effectiveTextLen=3707 images=0 audioClips=0
+2026-12-01T19:48:02.348Z D/LiteRtLM [DefaultDispatcher-worker-6] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=21 len=3707 maxOutputTokens=64
+2026-12-01T19:48:02.354Z D/LiteRtLM [DefaultDispatcher-worker-6] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=21 dispatchMs=6
+2026-12-01T19:48:09.645Z W/LiteRtLM [Thread-455] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=21 ttftMs=7297 dispatchMs=6 postDispatchTtftMs=7291 requestToFirstOutputMs=7297
+2026-12-01T19:48:12.962Z W/LiteRtLM [Thread-473] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=21 ttftMs=7297 dispatchMs=6 postDispatchTtftMs=7291 totalMs=10614 callbacks=18 outputChars=56 cancelled=false error=false requestTotalMs=10614
+2026-12-01T19:48:12.963Z I/LiteRtLM [Thread-473] LiteRT completion: runId=21 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=56 callbacks=18
+2026-12-01T19:48:12.963Z D/LiteRtRepository [main] [21] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:48:12.963Z D/LiteRtRepository [main] [21] native cleanup safepoint
+2026-12-01T19:48:12.964Z I/AiViewModel [DefaultDispatcher-worker-1] run[11] done: phase=EVAL mode=EVAL_JSON score=92 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:48:12.965Z D/LiteRtRepository [DefaultDispatcher-worker-3] [21] Conversation reset completed after safepoint
+2026-12-01T19:48:12.965Z D/LiteRtRepository [DefaultDispatcher-worker-1] [part=000] [21] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=21 model='Gemma3n4B' reason=native-terminated
+totalMs=10619 inferenceMs=10617 firstTokenMs=7298
+logicalDone=true logicalDoneAt=184021220
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=3 lastEventMsAgo=2
+chunks=18 emittedChars=56 capturedAll=true out.len=56
+=== OUTPUT (FULL) ===
+{"score":92,"missing_points":[],"followup_needed":false}
+2026-12-01T19:48:20.503Z D/SurveyVM [main] push -> Q16, navSize=24, stackSize=24
+2026-12-01T19:48:20.508Z D/SurveyVM [main] hasTwoStepPrompt[Q16] -> true (eval=194, fu=219)
+2026-12-01T19:48:27.862Z D/AiScreen [main] Speech started (node=Q16 role=MAIN)
+2026-12-01T19:50:12.008Z D/SurveyVM [DefaultDispatcher-worker-3] addAudioRef -> q=Q16, file=2026-12-01_19-22-16Z_voice_SM-S931U1_F757B79A4E33_01a2330e-c920-77ee-be79-af2253668a63_Q16_60b1e53e-fae2-490e-b0c0-15841267aeba.wav, sid=01a2330e-c920-77ee-be79-af2253668a63
+2026-12-01T19:50:12.091Z D/AiScreen [main] Speech committed (node=Q16 role=MAIN len=794)
+2026-12-01T19:50:18.356Z D/SurveyVM [main] getEvalPrompt[Q16] -> len=1195
+2026-12-01T19:50:18.357Z D/LiteRtRepository [DefaultDispatcher-worker-1] [22] request start model='Gemma3n4B' prompt.len=3714 sha=4137c8dd4c13b9ab gateWaitMs=1
+2026-12-01T19:50:18.357Z D/LiteRtRepository [DefaultDispatcher-worker-1] [part=000] [22] PROMPT (FULL) sha=4137c8dd4c13b9ab
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Kabla ya kutoa JSON, linganisha kila taarifa inayodhaniwa kukosekana na jibu la awali na kila jozi ya swali la ufuatiliaji na jibu lake iliyojibiwa. Ikiwa jibu la ufuatiliaji lililojibiwa linatoa moja kwa moja taarifa hiyo, usiiweke katika missing_points. Hesabu upya score, missing_points, na followup_needed pamoja kama uamuzi mmoja wa mwisho unaolingana. Wakati Required component catalog ipo, tathmini kila kipengele cha catalog kivyake: missing_points inaweza kuwa na ID za vipengele vilivyosanidiwa pekee. Ondoa ID ambayo kipengele chake kimetolewa katika jibu la awali au jozi za maswali ya ufuatiliaji zilizojibiwa; kamwe usirudishe maelezo ya kipengele au maswali katika missing_points. Wakati Required components block ya zamani ipo, missing_points inaweza kuwa na maandishi halisi ya vipengele vilivyosanidiwa ambavyo bado havijajibiwa. Wakati hakuna catalog wala Required components block, missing_points inaweza kuandikwa kwa Kiswahili. Tofautisha uhusiano na ukamilifu. Jibu linaweza kuwa kuhusu mada husika lakini bado lisikamilike. Toa alama 90-100 tu wakati mhojiwa ametoa kwa wazi kila kipengele muhimu kinachohitajika katika Lengo la jibu na Swali. Usikisie maelezo yanayokosekana kutokana na maarifa ya jumla, uwezekano, au kauli tupu kwamba tukio lilitokea. Jibu fupi linaweza kuwa kamili. Jibu refu au linalohusu mada lakini linaloacha kipengele chochote muhimu kinachohitajika lipate chini ya 90. Kwa mfano, kusema kwamba tukio lilitokea bila kueleza athari iliyoombwa ni jibu lisilokamilika. Kanuni ya ulinganifu: ikiwa missing_points si tupu au followup_needed ni true, score lazima iwe nambari kamili kutoka 1 hadi 89. Alama 90-100 zinaruhusiwa tu wakati missing_points=[] na followup_needed=false. Usitumie score 90 kama alama ya mpaka wakati kuna kitu chochote kinachokosekana. For score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Lengo la jibu: mahali pa kawaida pa kuuza mahindi baada ya kuvuna na sababu ya kuchagua soko/mnunuzi huyo.
+Question: Kwa kawaida unauza mahindi yako wapi baada ya kuvuna, na kwa nini unachagua kuuza hapo?
+Original answer: mada nyingi nauza mahindi yangu kwa mawakala wale madalali wanaokuja na malori kijijini kwetu maratu baada ya kuvuna
+nachagua kuwauzia hasa kwa sababu ni rahisi wanakuja moja kwa moja nyumbani kwangu wanapima na kupakia mahindi na wananilipa pesa tasilimu papo hapo
+wakati mwingine malipo huchukua wiki kadhaa shida ni kwamba madalali wakati mwingine hutoa bei ya chini hasa wakati kila mtu anavuna kwa wakati mmoja kwa
+2026-12-01T19:50:18.357Z D/LiteRtRepository [DefaultDispatcher-worker-1] [part=001]  hivyo ni sipohitaji pesa haraka naweka akiba ya magunia kadhaa na kuyauza baadaye kwenye soko la ghatundu au kwa viwanda vidogo vya posho ambapo bei ni nzuri kidogo pia nauza kilo chache kwa majirani zangu ambao mahindi yao yanaisha kabla ya mavuno yajayo lakini mnuzi wangu mkuni nauza madalipa saa
+ni madalali kwa sababu ya pesa za haraka na kutokuwa na gharama ya usafiri
+Answered followup pairs: 
+Required component catalog:
+- sale_destination: Soko au mnunuzi wa kawaida baada ya mavuno
+- destination_reason: Sababu ya kuchagua soko au mnunuzi huyo
+2026-12-01T19:50:18.358Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-01T19:50:18.359Z D/LiteRtRepository [DefaultDispatcher-worker-1] [22] initializeIfNeeded ok initMs=1
+2026-12-01T19:50:18.359Z D/LiteRtLM [DefaultDispatcher-worker-1] runInference start: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=22 hasText=true originalTextLen=3714 effectiveTextLen=3714 images=0 audioClips=0
+2026-12-01T19:50:18.359Z D/LiteRtLM [DefaultDispatcher-worker-1] LiteRT-LM sendMessageAsync(text): key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=22 len=3714 maxOutputTokens=64
+2026-12-01T19:50:18.365Z D/LiteRtLM [DefaultDispatcher-worker-1] sendMessageAsync accepted: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=22 dispatchMs=6
+2026-12-01T19:50:25.414Z W/LiteRtLM [Thread-474] Inference first output: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=22 ttftMs=7055 dispatchMs=6 postDispatchTtftMs=7049 requestToFirstOutputMs=7055
+2026-12-01T19:50:29.165Z W/LiteRtLM [Thread-495] Inference timing: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' runId=22 ttftMs=7055 dispatchMs=6 postDispatchTtftMs=7049 totalMs=10805 callbacks=21 outputChars=61 cancelled=false error=false requestTotalMs=10805
+2026-12-01T19:50:29.165Z I/LiteRtLM [Thread-495] LiteRT completion: runId=22 terminal=normal_onDone phase=unavailable engineTokenCapacity=4096 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=61 callbacks=21
+2026-12-01T19:50:29.165Z D/LiteRtRepository [main] [22] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-01T19:50:29.165Z D/LiteRtRepository [main] [22] native cleanup safepoint
+2026-12-01T19:50:29.166Z I/AiViewModel [DefaultDispatcher-worker-6] run[12] done: phase=EVAL mode=EVAL_JSON score=93 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-01T19:50:29.167Z D/LiteRtRepository [DefaultDispatcher-worker-3] [22] Conversation reset completed after safepoint
+2026-12-01T19:50:29.167Z D/LiteRtRepository [DefaultDispatcher-worker-6] [part=000] [22] FINALIZE: native-terminated
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=22 model='Gemma3n4B' reason=native-terminated
+totalMs=10811 inferenceMs=10808 firstTokenMs=7056
+logicalDone=true logicalDoneAt=184157422
+nativeTerminated=true cancelTag='null'
+lastDeltaMsAgo=3 lastEventMsAgo=2
+chunks=21 emittedChars=61 capturedAll=true out.len=61
+=== OUTPUT (FULL) ===
+{"score": 93, "missing_points": [], "followup_needed": false}
+2026-12-01T19:50:44.919Z D/SurveyVM [main] push -> Q17, navSize=25, stackSize=25
+2026-12-01T19:50:44.921Z D/SurveyVM [main] hasTwoStepPrompt[Q17] -> false (eval=0, fu=0)
+2026-12-01T19:50:50.110Z D/SurveyVM [main] push -> Review, navSize=26, stackSize=26
