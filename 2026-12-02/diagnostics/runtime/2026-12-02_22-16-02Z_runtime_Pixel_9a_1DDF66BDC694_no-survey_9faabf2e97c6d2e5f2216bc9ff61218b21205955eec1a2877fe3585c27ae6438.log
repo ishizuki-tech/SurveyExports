@@ -1,0 +1,66 @@
+event_utc=2026-12-02T22:16:02.875562Z
+capture_start_utc=2026-12-02T22:16:02.796Z
+capture_end_utc=2026-12-02T22:16:52.502500Z
+collection_scope=process_runtime_segment
+collector_process_session=86bbab30-b22b-4217-a567-2a00078208d9
+collector_process_pid=14146
+=== RuntimeLogStore Header ===
+ts=2026-12-02T22:16:02.875562Z
+v2_process_session=86bbab30-b22b-4217-a567-2a00078208d9
+v2_profile=PRODUCTION
+fileNameFormat=LEGACY
+appId=com.negi.survey
+versionName=0.0.1
+versionCode=188
+debug=false
+device=Google Pixel 9a
+sdk=36
+pid=14146
+==============================
+2026-12-02T22:16:02.875Z I/RuntimeLogStore [rtlog-io] start: actor launched (fileNameFormat=LEGACY)
+2026-12-02T22:16:02.796Z D/SurveyApp [main] attachBaseContext: pid=14146 process=com.negi.survey isMain=true sdk=36
+2026-12-02T22:16:02.797Z D/SurveyApp [main] bootTiming: attachBaseContext total=26ms
+2026-12-02T22:16:02.797Z D/SurveyApp [main] Skipping WorkManager init in attachBaseContext; will init lazily on first enqueue.
+2026-12-02T22:16:02.797Z D/SurveyApp [main] CrashCapture installed: where=SurveyApp:attachBaseContext
+2026-12-02T22:16:02.800Z I/RuntimeLogStore [main] start repair: ctx/dir refreshed
+2026-12-02T22:16:02.800Z D/SurveyApp [main] bootTiming: RuntimeLogStore.start took=0ms
+2026-12-02T22:16:02.800Z D/SurveyApp [main] bootTiming: AppRingLogStore.install took=0ms
+2026-12-02T22:16:02.800Z D/SurveyApp [main] onCreate: pid=14146 process=com.negi.survey isMain=true sdk=36
+2026-12-02T22:16:02.801Z D/SurveyApp [main] CrashCapture installed: where=SurveyApp:onCreate(rewrap)
+2026-12-02T22:16:02.801Z D/SurveyApp [main] CrashCapture self-healing registered.
+2026-12-02T22:16:02.801Z D/SurveyApp [main] bootTiming: onCreate total=1ms
+2026-12-02T22:16:03.560Z D/SurveyApp [DefaultDispatcher-worker-2] Startup survey recovery deferred: delay=2500ms
+2026-12-02T22:16:06.063Z D/SurveyApp [DefaultDispatcher-worker-2] Survey recovery WorkManager available. where=startupSurveyUploads(initial) took=0ms
+2026-12-02T22:16:06.429Z D/SurveyApp [DefaultDispatcher-worker-2] Startup survey recovery complete: discovered=1 attempted=1 submitted=1 active=0 trackerUnconfirmed=0 uploaded=0 deferred=0 invalid=0 operationalFailures=0 duplicates=0 unclassified=0
+2026-12-02T22:16:17.101Z D/LiteRtLM [DefaultDispatcher-worker-5] Initializing LiteRT-LM: model='Gemma3n4B', key='fs|dev=65086|ino=193158|size=4919541760|mtime=1794548738318'
+2026-12-02T22:16:17.101Z D/LiteRtLM [DefaultDispatcher-worker-5] Capabilities: image=false audio=false
+2026-12-02T22:16:17.101Z D/LiteRtLM [DefaultDispatcher-worker-5] Backend=com.google.ai.edge.litertlm.Backend$GPU@6d2c282 maxNumTokens=4096 (raw=4096) topK=64 topP=0.95 temp=1.0
+2026-12-02T22:16:17.101Z D/LiteRtLM [DefaultDispatcher-worker-5] Model path='/data/user/0/com.negi.survey/files/gemma-3n-E4B-it-int4.litertlm' sizeBytes=4919541760 lastModified=1794548738318
+2026-12-02T22:16:17.101Z W/LiteRtLM [DefaultDispatcher-worker-5] Large maxNumTokens=4096 requested. This increases KV-cache capacity and memory pressure. For short survey JSON/follow-up generation, validate whether a smaller configured value is sufficient.
+2026-12-02T22:16:17.102Z D/LiteRtLM [DefaultDispatcher-worker-5] LiteRT-LM native benchmark policy: enabled=false emulator=false
+2026-12-02T22:16:17.102Z D/LiteRtLM [DefaultDispatcher-worker-5] Speculative decoding / MTP policy: enabled=false runtimeFlagUpdated=true model='Gemma3n4B'
+2026-12-02T22:16:17.104Z D/LiteRtLM [DefaultDispatcher-worker-5] Engine cacheDir resolved: key='fs|dev=65086|ino=193158|size=4919541760|mtime=1794548738318' backend=com.google.ai.edge.litertlm.Backend$GPU@6d2c282 path='/data/user/0/com.negi.survey/no_backup/litertlm_cache/f2e26f03b4f9790e41684bde9e4fcf677894d801' filesBefore=2
+2026-12-02T22:16:24.264Z W/LiteRtLM [DefaultDispatcher-worker-5] Engine.initialize completed: key='fs|dev=65086|ino=193158|size=4919541760|mtime=1794548738318' backend=com.google.ai.edge.litertlm.Backend$GPU@6d2c282 took=7160ms cacheFilesAfter=2
+2026-12-02T22:16:24.268Z D/LiteRtLM [DefaultDispatcher-worker-5] createConversation completed: key='fs|dev=65086|ino=193158|size=4919541760|mtime=1794548738318' took=5ms
+2026-12-02T22:16:24.269Z D/LiteRtLM [DefaultDispatcher-worker-5] LiteRT-LM initialization succeeded: model='Gemma3n4B', key='fs|dev=65086|ino=193158|size=4919541760|mtime=1794548738318' engineMs=7160 conversationMs=5 totalMs=7168
+2026-12-02T22:16:24.288Z D/AiTrace [main] Installed (enabled=true ringEnabled=true)
+2026-12-02T22:16:24.296Z D/SurveyVM [main] init -> Start, session=0, uuid=01a238d4-8fe3-7004-b3ea-032bee142571, navSize=1, graphSize=28
+2026-12-02T22:16:24.304Z D/SurveyVM [main] config.validate -> issues=0
+2026-12-02T22:16:24.304Z D/SurveyVM [main] promptSources -> legacy=10, eval=0, follow=0
+2026-12-02T22:16:24.304Z D/SurveyVM [main] promptSources.preview -> legacy=[Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14b, Q15, Q16], eval=[], follow=[]
+2026-12-02T22:16:24.304Z D/SurveyVM [main] hasTwoStepPrompt[Q07] -> true (eval=244, fu=155)
+2026-12-02T22:16:24.304Z D/SurveyVM [main] hasTwoStepPrompt[Q08] -> true (eval=198, fu=223)
+2026-12-02T22:16:24.304Z D/SurveyVM [main] hasTwoStepPrompt[Q09] -> true (eval=216, fu=241)
+2026-12-02T22:16:24.304Z D/SurveyVM [main] hasTwoStepPrompt[Q10] -> true (eval=257, fu=282)
+2026-12-02T22:16:24.304Z D/SurveyVM [main] hasTwoStepPrompt[Q11] -> true (eval=784, fu=650)
+2026-12-02T22:16:24.304Z D/SurveyVM [main] hasTwoStepPrompt[Q12] -> true (eval=348, fu=259)
+2026-12-02T22:16:24.304Z D/SurveyVM [main] hasTwoStepPrompt[Q13] -> true (eval=781, fu=234)
+2026-12-02T22:16:24.304Z D/SurveyVM [main] hasTwoStepPrompt[Q14b] -> true (eval=150, fu=175)
+2026-12-02T22:16:24.304Z D/SurveyVM [main] hasTwoStepPrompt[Q15] -> true (eval=167, fu=192)
+2026-12-02T22:16:24.304Z D/SurveyVM [main] hasTwoStepPrompt[Q16] -> true (eval=194, fu=219)
+2026-12-02T22:16:24.304Z D/SurveyVM [main] AI prompt coverage OK (aiCount=10)
+2026-12-02T22:16:24.375Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65086|ino=193158|size=4919541760|mtime=1794548738318'
+2026-12-02T22:16:24.376Z D/LiteRtRepository [main] warmUp: initializeIfNeeded ok gateWaitMs=0 initMs=5
+2026-12-02T22:16:24.376Z D/LiteRtRepository [main] warmUp: Engine ready; representative inference disabled totalMs=5
+2026-12-02T22:16:49.653Z D/SurveyVM [DefaultDispatcher-worker-1] addAudioRef -> q=__home_free_text__, file=2026-12-02_22-16-24Z_voice_Pixel_9a_1DDF66BDC694_01a238d4-8fe3-7004-b3ea-032bee142571___home_free_text___4eab4d14-5785-4014-a3a3-462ce056aeea.wav, sid=01a238d4-8fe3-7004-b3ea-032bee142571
+2026-12-02T22:16:49.719Z D/SurveyVM [main] setRunFreeText(draft) -> len=43
