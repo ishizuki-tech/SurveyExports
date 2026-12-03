@@ -1,0 +1,42 @@
+event_utc=2026-12-03T21:28:18.775385Z
+capture_start_utc=2026-12-03T21:28:18.775385Z
+capture_end_utc=2026-12-03T21:28:33.241Z
+collection_scope=previous_process_runtime_segment
+collector_process_session=71a641da-e132-4e20-bfac-9eb45e2a24d5
+collector_process_pid=27873
+=== RuntimeLogStore Header ===
+ts=2026-12-03T21:28:18.775385Z
+v2_process_session=790b86d7-94c3-468e-a430-2d38c25f8f27
+v2_profile=PRODUCTION
+fileNameFormat=LEGACY
+appId=com.negi.survey
+versionName=0.0.1
+versionCode=188
+debug=false
+device=Google Pixel 9a
+sdk=36
+pid=27373
+==============================
+2026-12-03T21:28:18.775Z I/RuntimeLogStore [rtlog-io] start: actor launched (fileNameFormat=LEGACY)
+2026-12-03T21:28:18.669Z D/SurveyApp [main] attachBaseContext: pid=27373 process=com.negi.survey isMain=true sdk=36
+2026-12-03T21:28:18.669Z D/SurveyApp [main] bootTiming: attachBaseContext total=30ms
+2026-12-03T21:28:18.669Z D/SurveyApp [main] Skipping WorkManager init in attachBaseContext; will init lazily on first enqueue.
+2026-12-03T21:28:18.669Z D/SurveyApp [main] CrashCapture installed: where=SurveyApp:attachBaseContext
+2026-12-03T21:28:18.676Z I/RuntimeLogStore [main] start repair: ctx/dir refreshed
+2026-12-03T21:28:18.676Z D/SurveyApp [main] bootTiming: RuntimeLogStore.start took=0ms
+2026-12-03T21:28:18.676Z D/SurveyApp [main] bootTiming: AppRingLogStore.install took=0ms
+2026-12-03T21:28:18.676Z D/SurveyApp [main] onCreate: pid=27373 process=com.negi.survey isMain=true sdk=36
+2026-12-03T21:28:18.676Z D/SurveyApp [main] CrashCapture installed: where=SurveyApp:onCreate(rewrap)
+2026-12-03T21:28:18.676Z D/SurveyApp [main] CrashCapture self-healing registered.
+2026-12-03T21:28:18.677Z D/SurveyApp [main] bootTiming: onCreate total=1ms
+2026-12-03T21:28:19.838Z D/SurveyApp [DefaultDispatcher-worker-2] Startup survey recovery deferred: delay=2500ms
+2026-12-03T21:28:22.339Z D/SurveyApp [DefaultDispatcher-worker-3] Survey recovery WorkManager available. where=startupSurveyUploads(initial) took=0ms
+2026-12-03T21:28:22.721Z D/SurveyApp [DefaultDispatcher-worker-3] Startup survey recovery complete: discovered=0 attempted=0 submitted=0 active=0 trackerUnconfirmed=0 uploaded=0 deferred=0 invalid=0 operationalFailures=0 duplicates=0 unclassified=0
+2026-12-03T21:28:26.351Z D/LiteRtLM [DefaultDispatcher-worker-7] Initializing LiteRT-LM: model='Gemma3n4B', key='fs|dev=65086|ino=193158|size=4919541760|mtime=1794548738318'
+2026-12-03T21:28:26.352Z D/LiteRtLM [DefaultDispatcher-worker-7] Capabilities: image=false audio=false
+2026-12-03T21:28:26.352Z D/LiteRtLM [DefaultDispatcher-worker-7] Backend=com.google.ai.edge.litertlm.Backend$GPU@915927a maxNumTokens=1024 (raw=1024) topK=1 topP=0.0 temp=0.0
+2026-12-03T21:28:26.352Z D/LiteRtLM [DefaultDispatcher-worker-7] Model path='/data/user/0/com.negi.survey/files/gemma-3n-E4B-it-int4.litertlm' sizeBytes=4919541760 lastModified=1794548738318
+2026-12-03T21:28:26.352Z D/LiteRtLM [DefaultDispatcher-worker-7] LiteRT-LM native benchmark policy: enabled=false emulator=false
+2026-12-03T21:28:26.352Z D/LiteRtLM [DefaultDispatcher-worker-7] Speculative decoding / MTP policy: enabled=false runtimeFlagUpdated=true model='Gemma3n4B'
+2026-12-03T21:28:26.352Z D/LiteRtLM [DefaultDispatcher-worker-7] Engine cacheDir resolved: key='fs|dev=65086|ino=193158|size=4919541760|mtime=1794548738318' backend=com.google.ai.edge.litertlm.Backend$GPU@915927a path='/data/user/0/com.negi.survey/no_backup/litertlm_cache/f2e26f03b4f9790e41684bde9e4fcf677894d801' filesBefore=2
+2026-12-03T21:28:33.244Z W/LiteRtLM [DefaultDispatcher-worker-7] Engine.initialize completed: key='fs|dev=65086|ino=193158|size=4919541760|mtime=1794548738318' backend=com.google.ai.edge.litertlm.Backend$GPU@915927a took=6891ms cacheFilesAfter=2
