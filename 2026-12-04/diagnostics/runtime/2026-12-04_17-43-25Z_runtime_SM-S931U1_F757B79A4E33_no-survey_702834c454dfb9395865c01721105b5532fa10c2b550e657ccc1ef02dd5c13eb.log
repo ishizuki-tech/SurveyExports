@@ -1,0 +1,55 @@
+event_utc=2026-12-04T17:43:25.133590Z
+capture_start_utc=2026-12-04T17:43:25.133Z
+capture_end_utc=2026-12-04T17:45:09.255847Z
+collection_scope=process_runtime_segment
+collector_process_session=2831f895-4504-4db1-8acd-cf51711ebc5b
+collector_process_pid=3574
+=== RuntimeLogStore Header ===
+ts=2026-12-04T17:43:25.133590Z
+v2_process_session=2831f895-4504-4db1-8acd-cf51711ebc5b
+v2_profile=PRODUCTION
+fileNameFormat=LEGACY
+appId=com.negi.survey
+versionName=0.0.1
+versionCode=194
+debug=false
+device=samsung SM-S931U1
+sdk=37
+pid=3574
+==============================
+2026-12-04T17:43:25.133Z I/RuntimeLogStore [rtlog-io] --- rotated (reason=plain_snapshot:survey_finalized) ---
+2026-12-04T17:43:25.559Z D/SurveyVM [main] push -> Done, navSize=27, stackSize=27
+2026-12-04T17:44:39.001Z D/SurveyVM [main] resetAudioRefs -> cleared
+2026-12-04T17:44:39.002Z D/SurveyVM [main] resetNavToStart -> key=com.negi.survey.vm.FlowHome@b3d38ac, navSize=1
+2026-12-04T17:44:39.002Z D/SurveyVM [main] resetToStart -> Start, session=1, uuid=01a24228-7b58-7274-9e49-13719f9bfc41, preserveDraft=false, draftLen=0
+2026-12-04T17:44:39.002Z I/AiViewModel [main] onCleared: ViewModel is being cleared -> stopCurrentRunInternal()
+2026-12-04T17:44:55.855Z D/LiteRtLM [DefaultDispatcher-worker-8] Initializing LiteRT-LM: model='Gemma3n4B', key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-04T17:44:55.855Z D/LiteRtLM [DefaultDispatcher-worker-8] Capabilities: image=false audio=false
+2026-12-04T17:44:55.855Z D/LiteRtLM [DefaultDispatcher-worker-8] Backend=com.google.ai.edge.litertlm.Backend$GPU@1d67faf maxNumTokens=4096 (raw=4096) topK=64 topP=0.95 temp=1.0
+2026-12-04T17:44:55.855Z D/LiteRtLM [DefaultDispatcher-worker-8] Model path='/data/user/0/com.negi.survey/files/gemma-3n-E4B-it-int4.litertlm' sizeBytes=4919541760 lastModified=1795489676892
+2026-12-04T17:44:55.855Z W/LiteRtLM [DefaultDispatcher-worker-8] Large maxNumTokens=4096 requested. This increases KV-cache capacity and memory pressure. For short survey JSON/follow-up generation, validate whether a smaller configured value is sufficient.
+2026-12-04T17:44:55.855Z D/LiteRtLM [DefaultDispatcher-worker-8] LiteRT-LM native benchmark policy: enabled=false emulator=false
+2026-12-04T17:44:55.855Z D/LiteRtLM [DefaultDispatcher-worker-8] Speculative decoding / MTP policy: enabled=false runtimeFlagUpdated=true model='Gemma3n4B'
+2026-12-04T17:44:55.856Z D/LiteRtLM [DefaultDispatcher-worker-8] Engine cacheDir resolved: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' backend=com.google.ai.edge.litertlm.Backend$GPU@1d67faf path='/data/user/0/com.negi.survey/no_backup/litertlm_cache/10de6d5f0fb801b6491642c36c477741acc0ae0f' filesBefore=2
+2026-12-04T17:45:04.859Z W/LiteRtLM [DefaultDispatcher-worker-8] Engine.initialize completed: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' backend=com.google.ai.edge.litertlm.Backend$GPU@1d67faf took=9003ms cacheFilesAfter=2
+2026-12-04T17:45:04.860Z D/LiteRtLM [DefaultDispatcher-worker-8] createConversation completed: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' took=1ms
+2026-12-04T17:45:04.860Z D/LiteRtLM [DefaultDispatcher-worker-8] LiteRT-LM initialization succeeded: model='Gemma3n4B', key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892' engineMs=9003 conversationMs=1 totalMs=9006
+2026-12-04T17:45:04.871Z D/AiTrace [main] Installed (enabled=true ringEnabled=true)
+2026-12-04T17:45:04.873Z D/SurveyVM [main] init -> Start, session=0, uuid=01a24228-e068-7668-8cc9-1c2b754a8dde, navSize=1, graphSize=28
+2026-12-04T17:45:04.877Z D/SurveyVM [main] config.validate -> issues=0
+2026-12-04T17:45:04.877Z D/SurveyVM [main] promptSources -> legacy=10, eval=0, follow=0
+2026-12-04T17:45:04.877Z D/SurveyVM [main] promptSources.preview -> legacy=[Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14b, Q15, Q16], eval=[], follow=[]
+2026-12-04T17:45:04.877Z D/SurveyVM [main] hasTwoStepPrompt[Q07] -> true (eval=244, fu=155)
+2026-12-04T17:45:04.877Z D/SurveyVM [main] hasTwoStepPrompt[Q08] -> true (eval=198, fu=223)
+2026-12-04T17:45:04.877Z D/SurveyVM [main] hasTwoStepPrompt[Q09] -> true (eval=216, fu=241)
+2026-12-04T17:45:04.877Z D/SurveyVM [main] hasTwoStepPrompt[Q10] -> true (eval=257, fu=282)
+2026-12-04T17:45:04.877Z D/SurveyVM [main] hasTwoStepPrompt[Q11] -> true (eval=784, fu=650)
+2026-12-04T17:45:04.877Z D/SurveyVM [main] hasTwoStepPrompt[Q12] -> true (eval=348, fu=259)
+2026-12-04T17:45:04.877Z D/SurveyVM [main] hasTwoStepPrompt[Q13] -> true (eval=781, fu=234)
+2026-12-04T17:45:04.877Z D/SurveyVM [main] hasTwoStepPrompt[Q14b] -> true (eval=150, fu=175)
+2026-12-04T17:45:04.877Z D/SurveyVM [main] hasTwoStepPrompt[Q15] -> true (eval=167, fu=192)
+2026-12-04T17:45:04.877Z D/SurveyVM [main] hasTwoStepPrompt[Q16] -> true (eval=194, fu=219)
+2026-12-04T17:45:04.877Z D/SurveyVM [main] AI prompt coverage OK (aiCount=10)
+2026-12-04T17:45:04.911Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65103|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-04T17:45:04.911Z D/LiteRtRepository [main] warmUp: initializeIfNeeded ok gateWaitMs=0 initMs=3
+2026-12-04T17:45:04.911Z D/LiteRtRepository [main] warmUp: Engine ready; representative inference disabled totalMs=3
