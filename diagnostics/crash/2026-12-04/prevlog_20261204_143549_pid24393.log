@@ -1,0 +1,313 @@
+=== Previous Session Logcat ===
+captured_time_utc=20261204_143549
+captured_time_local=20261204_173549
+marker=2026-12-03 17:35:02.562
+preferred_prev_pid=23864
+note=best-effort; buffers may be overwritten before next start
+sdk=36
+device=samsung SM-F936B
+appId=com.negi.survey
+versionName=0.0.1
+versionCode=163
+
+=== Logcat (since marker) ===
+--------- beginning of main
+12-04 17:35:46.118 24393 24393 I com.negi.survey: Using CollectorTypeCMC GC.
+12-04 17:35:46.121 24393 24393 E com.negi.survey: Not starting debugger since process cannot load the jdwp agent.
+12-04 17:35:46.124 24393 24393 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-04 17:35:46.128 24393 24393 D ActivityThread: setConscryptValidator
+12-04 17:35:46.128 24393 24393 D ActivityThread: setConscryptValidator - put
+12-04 17:35:46.148 24393 24393 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-04 17:35:46.148 24393 24393 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-04 17:35:46.194 24393 24393 D nativeloader: Configuring clns-9 for other apk /data/app/~~NAGeasON4wbOvddPcFHKsQ==/com.negi.survey-km73-AIu_lfZ6sQ7YSM-9A==/base.apk. target_sdk_version=36, uses_libraries=libOpenCL.so, library_path=/data/app/~~NAGeasON4wbOvddPcFHKsQ==/com.negi.survey-km73-AIu_lfZ6sQ7YSM-9A==/lib/arm64:/data/app/~~NAGeasON4wbOvddPcFHKsQ==/com.negi.survey-km73-AIu_lfZ6sQ7YSM-9A==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.negi.survey
+12-04 17:35:46.214 24393 24393 V GraphicsEnvironment: Currently set values for:
+12-04 17:35:46.214 24393 24393 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-04 17:35:46.214 24393 24393 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-04 17:35:46.214 24393 24393 V GraphicsEnvironment: com.negi.survey is not listed in per-application setting
+12-04 17:35:46.214 24393 24393 V GraphicsEnvironment: ANGLE allowlist from config: 
+12-04 17:35:46.214 24393 24393 V GraphicsEnvironment: com.negi.survey is not listed in ANGLE allowlist or settings, returning default
+12-04 17:35:46.214 24393 24393 V GraphicsEnvironment: App is not on the allowlist for updatable production driver.
+12-04 17:35:46.397 24393 24393 D nativeloader: Load /data/app/~~NAGeasON4wbOvddPcFHKsQ==/com.negi.survey-km73-AIu_lfZ6sQ7YSM-9A==/base.apk!/lib/arm64-v8a/liblitertlm_jni.so using class loader ns clns-9 (caller=/data/app/~~NAGeasON4wbOvddPcFHKsQ==/com.negi.survey-km73-AIu_lfZ6sQ7YSM-9A==/base.apk!classes4.dex): ok
+12-04 17:35:46.397 24393 24393 D SurveyApp: Loaded LiteRTLM JNI: litertlm_jni where=attachBaseContext
+12-04 17:35:46.426 24393 24393 D AppRingLogStore: installed: dir=/data/user/0/com.negi.survey/files/diagnostics/applog_ring idx=0
+12-04 17:35:46.427 24393 24412 D RuntimeLogStore: openWriter: start -> /data/user/0/com.negi.survey/files/diagnostics/runtime_logs/rtlog_20261204_143546_419_pid24393_seq1.log (bytes=0 format=LEGACY)
+12-04 17:35:46.428 24393 24393 D CrashCapture: install: ensured default handler. where=SurveyApp:attachBaseContext pid=24393 default=com.negi.survey.CrashCapture$CrashHandler@7a0e22e
+12-04 17:35:46.432 24393 24412 D RuntimeLogStore: retention: start files=2 kept=2 totalBytes=646
+12-04 17:35:46.503 24393 24393 D SurveyApp: LiteRTLM JNI already loaded; skip. where=onCreate(retry)
+12-04 17:35:46.506 24393 24393 D CrashCapture: install: ensured default handler. where=SurveyApp:onCreate(rewrap) pid=24393 default=com.negi.survey.CrashCapture$CrashHandler@7a0e22e
+12-04 17:35:46.506 24393 24393 D CrashCapture: registerSelfHealing: ActivityLifecycleCallbacks registered. mode=onResumedOnly
+12-04 17:35:46.538 24393 24393 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-04 17:35:46.538 24393 24393 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-04 17:35:46.540 24393 24415 D WM-ForceStopRunnable: Is default app process = true
+12-04 17:35:46.540 24393 24415 D WM-ForceStopRunnable: Performing cleanup operations.
+12-04 17:35:46.544 24393 24393 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=c04746e9-7b1a-40ae-8701-13639c237939, generation=0)
+12-04 17:35:46.555 24393 24415 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-04 17:35:46.609 24393 24445 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=c04746e9-7b1a-40ae-8701-13639c237939, generation=0)
+12-04 17:35:46.617 24393 24393 D WM-WorkerWrapper: Starting work for com.negi.survey.net.GitHubUploadWorker
+12-04 17:35:46.624 24393 24446 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemalarm.RescheduleReceiver
+12-04 17:35:46.627 24393 24415 I WM-Processor: Moving WorkSpec (c04746e9-7b1a-40ae-8701-13639c237939) to the foreground
+12-04 17:35:46.640 24393 24447 W github_upload: doWork: setForeground failed; continuing best-effort. err=startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:46.640 24393 24447 W github_upload: android.app.ForegroundServiceStartNotAllowedException: startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:54)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:50)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.os.Parcel.readParcelableInternal(Parcel.java:5229)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.os.Parcel.readParcelable(Parcel.java:5211)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3349)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.os.Parcel.createException(Parcel.java:3338)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3321)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3263)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.app.IActivityManager$Stub$Proxy.startService(IActivityManager.java:6740)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2110)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2075)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:877)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:871)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:563)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at androidx.work.impl.Processor.startForeground(Processor.java:205)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater.lambda$setForegroundAsync$0$androidx-work-impl-utils-WorkForegroundUpdater(WorkForegroundUpdater.java:93)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at androidx.work.ListenableFutureKt.executeAsync$lambda$4$lambda$3(ListenableFuture.kt:59)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at androidx.work.ListenableFutureKt$$ExternalSyntheticLambda3.run(D8$$SyntheticClass:0)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-04 17:35:46.640 24393 24447 W github_upload: 	at java.lang.Thread.run(Thread.java:1119)
+12-04 17:35:46.653 24393 24447 D GitHubUploader: uploadStream: owner=ishizuki-tech repo=SurveyExports branch=main path=diagnostics/crash/2026-12-02/ring_store/20261202_143456_pid31318_u146302/seg_00.log size=3651 maxRawBytesHint=1000000 maxRequestBytesHint=2800000
+12-04 17:35:46.653 24393 24430 D WM-WorkProgressUpdater: Updating progress for c04746e9-7b1a-40ae-8701-13639c237939 (Data {pct : 0, mode : file})
+12-04 17:35:46.655 24393 24430 I WM-Processor: Moving WorkSpec (c04746e9-7b1a-40ae-8701-13639c237939) to the foreground
+12-04 17:35:47.349 24393 24415 D WM-WorkProgressUpdater: Updating progress for c04746e9-7b1a-40ae-8701-13639c237939 (Data {pct : 90, mode : file})
+12-04 17:35:47.376 24393 24415 I WM-Processor: Moving WorkSpec (c04746e9-7b1a-40ae-8701-13639c237939) to the foreground
+12-04 17:35:48.861 24393 24393 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=ec4be724-80c0-469f-a92b-42542edadc1a, generation=0)
+12-04 17:35:48.866 24393 24430 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=ec4be724-80c0-469f-a92b-42542edadc1a, generation=0)
+12-04 17:35:48.871 24393 24393 D WM-WorkerWrapper: Starting work for com.negi.survey.net.GitHubUploadWorker
+12-04 17:35:48.873 24393 24415 I WM-Processor: Moving WorkSpec (ec4be724-80c0-469f-a92b-42542edadc1a) to the foreground
+12-04 17:35:48.876 24393 24393 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=ce344f93-8ddc-4e3b-afd8-e737f17d1e89, generation=0)
+12-04 17:35:48.876 24393 24460 W github_upload: doWork: setForeground failed; continuing best-effort. err=startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:48.876 24393 24460 W github_upload: android.app.ForegroundServiceStartNotAllowedException: startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:54)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:50)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.os.Parcel.readParcelableInternal(Parcel.java:5229)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.os.Parcel.readParcelable(Parcel.java:5211)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3349)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.os.Parcel.createException(Parcel.java:3338)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3321)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3263)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.app.IActivityManager$Stub$Proxy.startService(IActivityManager.java:6740)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2110)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2075)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:877)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:871)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:563)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at androidx.work.impl.Processor.startForeground(Processor.java:205)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater.lambda$setForegroundAsync$0$androidx-work-impl-utils-WorkForegroundUpdater(WorkForegroundUpdater.java:93)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at androidx.work.ListenableFutureKt.executeAsync$lambda$4$lambda$3(ListenableFuture.kt:59)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at androidx.work.ListenableFutureKt$$ExternalSyntheticLambda3.run(D8$$SyntheticClass:0)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-04 17:35:48.876 24393 24460 W github_upload: 	at java.lang.Thread.run(Thread.java:1119)
+12-04 17:35:48.877 24393 24415 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=ce344f93-8ddc-4e3b-afd8-e737f17d1e89, generation=0)
+12-04 17:35:48.881 24393 24460 D GitHubUploader: uploadStream: owner=ishizuki-tech repo=SurveyExports branch=main path=diagnostics/crash/2026-12-03/prevlog_20261202_143455_pid31318.log size=21061 maxRawBytesHint=1000000 maxRequestBytesHint=2800000
+12-04 17:35:48.881 24393 24446 D WM-WorkProgressUpdater: Updating progress for ec4be724-80c0-469f-a92b-42542edadc1a (Data {pct : 0, mode : file})
+12-04 17:35:48.883 24393 24446 I WM-Processor: Moving WorkSpec (ec4be724-80c0-469f-a92b-42542edadc1a) to the foreground
+12-04 17:35:48.886 24393 24393 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=44062958-d2de-4cd7-a813-caf20ed045e5, generation=0)
+12-04 17:35:48.886 24393 24393 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=c2ed9f35-7208-41f1-9c07-206d54d1755c, generation=0)
+12-04 17:35:48.886 24393 24393 D WM-WorkerWrapper: Starting work for com.negi.survey.net.GitHubUploadWorker
+12-04 17:35:48.887 24393 24446 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=44062958-d2de-4cd7-a813-caf20ed045e5, generation=0)
+12-04 17:35:48.887 24393 24446 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=c2ed9f35-7208-41f1-9c07-206d54d1755c, generation=0)
+12-04 17:35:48.889 24393 24393 D WM-WorkerWrapper: Starting work for com.negi.survey.net.GitHubUploadWorker
+12-04 17:35:48.896 24393 24393 D WM-WorkerWrapper: Starting work for com.negi.survey.net.GitHubUploadWorker
+12-04 17:35:48.898 24393 24430 I WM-Processor: Moving WorkSpec (ce344f93-8ddc-4e3b-afd8-e737f17d1e89) to the foreground
+12-04 17:35:48.901 24393 24452 W github_upload: doWork: setForeground failed; continuing best-effort. err=startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:48.901 24393 24452 W github_upload: android.app.ForegroundServiceStartNotAllowedException: startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:54)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:50)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.os.Parcel.readParcelableInternal(Parcel.java:5229)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.os.Parcel.readParcelable(Parcel.java:5211)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3349)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.os.Parcel.createException(Parcel.java:3338)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3321)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3263)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.app.IActivityManager$Stub$Proxy.startService(IActivityManager.java:6740)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2110)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2075)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:877)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:871)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:563)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at androidx.work.impl.Processor.startForeground(Processor.java:205)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater.lambda$setForegroundAsync$0$androidx-work-impl-utils-WorkForegroundUpdater(WorkForegroundUpdater.java:93)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at androidx.work.ListenableFutureKt.executeAsync$lambda$4$lambda$3(ListenableFuture.kt:59)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at androidx.work.ListenableFutureKt$$ExternalSyntheticLambda3.run(D8$$SyntheticClass:0)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-04 17:35:48.901 24393 24452 W github_upload: 	at java.lang.Thread.run(Thread.java:1119)
+12-04 17:35:48.901 24393 24430 I WM-Processor: Moving WorkSpec (44062958-d2de-4cd7-a813-caf20ed045e5) to the foreground
+12-04 17:35:48.903 24393 24430 I WM-Processor: Moving WorkSpec (c2ed9f35-7208-41f1-9c07-206d54d1755c) to the foreground
+12-04 17:35:48.906 24393 24452 D GitHubUploader: uploadStream: owner=ishizuki-tech repo=SurveyExports branch=main path=diagnostics/crash/2026-12-03/exit_20261114_170222_1794675742618_pid31357_r3.log size=378 maxRawBytesHint=1000000 maxRequestBytesHint=2800000
+12-04 17:35:48.907 24393 24526 W github_upload: doWork: setForeground failed; continuing best-effort. err=startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:48.907 24393 24526 W github_upload: android.app.ForegroundServiceStartNotAllowedException: startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:54)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:50)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.os.Parcel.readParcelableInternal(Parcel.java:5229)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.os.Parcel.readParcelable(Parcel.java:5211)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3349)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.os.Parcel.createException(Parcel.java:3338)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3321)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3263)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.app.IActivityManager$Stub$Proxy.startService(IActivityManager.java:6740)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2110)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2075)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:877)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:871)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:563)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at androidx.work.impl.Processor.startForeground(Processor.java:205)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater.lambda$setForegroundAsync$0$androidx-work-impl-utils-WorkForegroundUpdater(WorkForegroundUpdater.java:93)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at androidx.work.ListenableFutureKt.executeAsync$lambda$4$lambda$3(ListenableFuture.kt:59)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at androidx.work.ListenableFutureKt$$ExternalSyntheticLambda3.run(D8$$SyntheticClass:0)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-04 17:35:48.907 24393 24526 W github_upload: 	at java.lang.Thread.run(Thread.java:1119)
+12-04 17:35:48.907 24393 24445 D WM-WorkProgressUpdater: Updating progress for ce344f93-8ddc-4e3b-afd8-e737f17d1e89 (Data {pct : 0, mode : file})
+12-04 17:35:48.908 24393 24445 I WM-Processor: Moving WorkSpec (ce344f93-8ddc-4e3b-afd8-e737f17d1e89) to the foreground
+12-04 17:35:48.911 24393 24526 D GitHubUploader: uploadStream: owner=ishizuki-tech repo=SurveyExports branch=main path=diagnostics/crash/2026-12-03/prevlog_20261203_143501_pid23864.log size=33391 maxRawBytesHint=1000000 maxRequestBytesHint=2800000
+12-04 17:35:48.914 24393 24445 D WM-WorkProgressUpdater: Updating progress for 44062958-d2de-4cd7-a813-caf20ed045e5 (Data {pct : 0, mode : file})
+12-04 17:35:48.915 24393 24445 I WM-Processor: Moving WorkSpec (44062958-d2de-4cd7-a813-caf20ed045e5) to the foreground
+12-04 17:35:48.916 24393 24531 W github_upload: doWork: setForeground failed; continuing best-effort. err=startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:48.916 24393 24531 W github_upload: android.app.ForegroundServiceStartNotAllowedException: startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:54)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:50)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.os.Parcel.readParcelableInternal(Parcel.java:5229)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.os.Parcel.readParcelable(Parcel.java:5211)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3349)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.os.Parcel.createException(Parcel.java:3338)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3321)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3263)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.app.IActivityManager$Stub$Proxy.startService(IActivityManager.java:6740)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2110)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2075)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:877)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:871)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:563)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at androidx.work.impl.Processor.startForeground(Processor.java:205)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater.lambda$setForegroundAsync$0$androidx-work-impl-utils-WorkForegroundUpdater(WorkForegroundUpdater.java:93)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at androidx.work.ListenableFutureKt.executeAsync$lambda$4$lambda$3(ListenableFuture.kt:59)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at androidx.work.ListenableFutureKt$$ExternalSyntheticLambda3.run(D8$$SyntheticClass:0)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-04 17:35:48.916 24393 24531 W github_upload: 	at java.lang.Thread.run(Thread.java:1119)
+12-04 17:35:48.920 24393 24531 D GitHubUploader: uploadStream: owner=ishizuki-tech repo=SurveyExports branch=main path=diagnostics/crash/2026-12-03/exit_20261201_142647_1796135207286_pid18601_r3.log size=379 maxRawBytesHint=1000000 maxRequestBytesHint=2800000
+12-04 17:35:48.920 24393 24430 D WM-WorkProgressUpdater: Updating progress for c2ed9f35-7208-41f1-9c07-206d54d1755c (Data {pct : 0, mode : file})
+12-04 17:35:48.922 24393 24430 I WM-Processor: Moving WorkSpec (c2ed9f35-7208-41f1-9c07-206d54d1755c) to the foreground
+12-04 17:35:49.013 24393 24393 D github_upload: enqueueStartupRuntimeLogsUpload: uniqueName=upload_runtime_logs_startup policy=KEEP session=startup_runtime_20261204_143549_992ad131
+12-04 17:35:49.016 24393 24393 D github_upload: enqueueStartupRingLogsUpload: uniqueName=upload_ring_logs_startup policy=KEEP session=startup_ring_20261204_143549_f72be056
+12-04 17:35:49.017 24393 24535 D CrashCapture: enqueuePendingCrashUploadsIfPossible enter where=SurveyApp:enqueuePending(immediate):bg pid=24393 thread=CrashCapture-Enqueue
+12-04 17:35:49.026 24393 24445 D WM-SystemJobScheduler: Scheduling work ID 1e237431-ff29-463c-ba6c-9572944402daJob ID 124
+12-04 17:35:49.027 24393 24535 D CrashCapture: Staged exit info: /data/user/0/com.negi.survey/files/diagnostics/crash/exit_20261203_145903_1796309943802_pid23864_r3.log bytes=378 reason=3 pid=23864
+12-04 17:35:49.035 24393 24393 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=1e237431-ff29-463c-ba6c-9572944402da, generation=0)
+12-04 17:35:49.039 24393 24445 D WM-GreedyScheduler: Starting tracking for 1e237431-ff29-463c-ba6c-9572944402da
+12-04 17:35:49.054 24393 24445 D WM-SystemJobScheduler: Scheduling work ID d1b9b99a-5e7d-4fc4-98dd-89762c9dcd0bJob ID 125
+12-04 17:35:49.058 24393 24393 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=d1b9b99a-5e7d-4fc4-98dd-89762c9dcd0b, generation=0)
+12-04 17:35:49.059 24393 24445 D WM-GreedyScheduler: Starting tracking for d1b9b99a-5e7d-4fc4-98dd-89762c9dcd0b,1e237431-ff29-463c-ba6c-9572944402da
+12-04 17:35:49.066 24393 24447 D GitHubUploader: uploadStream: done url=https://github.com/ishizuki-tech/SurveyExports/blob/main/diagnostics/crash/2026-12-02/ring_store/20261202_143456_pid31318_u146302/seg_00.log sha=f7ee876807d04f7e2b32837f13c9a13cff59d530
+12-04 17:35:49.069 24393 24415 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=1e237431-ff29-463c-ba6c-9572944402da, generation=0)
+12-04 17:35:49.069 24393 24415 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=d1b9b99a-5e7d-4fc4-98dd-89762c9dcd0b, generation=0)
+12-04 17:35:49.070 24393 24415 D WM-WorkProgressUpdater: Updating progress for c04746e9-7b1a-40ae-8701-13639c237939 (Data {pct : 95, mode : file})
+12-04 17:35:49.073 24393 24415 I WM-Processor: Moving WorkSpec (c04746e9-7b1a-40ae-8701-13639c237939) to the foreground
+12-04 17:35:49.076 24393 24446 I WM-Processor: Moving WorkSpec (c04746e9-7b1a-40ae-8701-13639c237939) to the foreground
+12-04 17:35:49.081 24393 24393 D WM-WorkerWrapper: Starting work for com.negi.survey.net.GitHubUploadWorker
+12-04 17:35:49.084 24393 24393 D WM-WorkerWrapper: Starting work for com.negi.survey.net.GitHubUploadWorker
+12-04 17:35:49.085 24393 24446 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=c04746e9-7b1a-40ae-8701-13639c237939, tags={ com.negi.survey.net.GitHubUploadWorker,github_upload,github_upload:ring:diagnostics_crash_ring_store_20261202_143456_pid31318_u146302_seg_00.log_1b57aa14 } ]
+12-04 17:35:49.087 24393 24393 D WM-Processor: Processor c04746e9-7b1a-40ae-8701-13639c237939 executed; reschedule = false
+12-04 17:35:49.087 24393 24393 D WM-SystemJobService: c04746e9-7b1a-40ae-8701-13639c237939 executed on JobScheduler
+12-04 17:35:49.087 24393 24446 D WM-WorkConstraintsTrack: NetworkRequestConstraintController register shared callback
+12-04 17:35:49.096 24393 24446 D ConnectivityManager: StackLog: [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:4736)] [android.net.ConnectivityManager.registerDefaultNetworkCallbackForUid(ConnectivityManager.java:5461)] [android.net.ConnectivityManager.registerDefaultNetworkCallback(ConnectivityManager.java:5428)] [android.net.ConnectivityManager.registerDefaultNetworkCallback(ConnectivityManager.java:5402)] [androidx.work.impl.constraints.SharedNetworkCallback.addCallback(WorkConstraintsTracker.kt:362)] [androidx.work.impl.constraints.NetworkRequestConstraintController$track$1.invokeSuspend(WorkConstraintsTracker.kt:179)] [androidx.work.impl.constraints.NetworkRequestConstraintController$track$1.invoke(Unknown Source:8)] [androidx.work.impl.constraints.NetworkRequestConstraintController$track$1.invoke(Unknown Source:4)] [kotlinx.coroutines.flow.ChannelFlowBuilder.collectTo$suspendImpl(Builders.kt:316)] [kotlinx.coroutines.flow.ChannelFlowBuilder.collectTo(Unknown Source:0)] [kotlinx.coroutines.flow.CallbackFlowBuilder.collectTo(Builders.kt:330)] [kotlinx.coroutines.flow.internal.ChannelFlow$collectToFun$1.invokeSuspend(ChannelFlow.kt:56)] [kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)] [kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)] [androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)] [java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)] [java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)] [java.lang.Thread.run(Thread.java:1119)]
+12-04 17:35:49.101 24393 24446 I WM-Processor: Moving WorkSpec (1e237431-ff29-463c-ba6c-9572944402da) to the foreground
+12-04 17:35:49.103 24393 24447 W github_upload: doWork: setForeground failed; continuing best-effort. err=startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:49.103 24393 24447 W github_upload: android.app.ForegroundServiceStartNotAllowedException: startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:54)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:50)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.os.Parcel.readParcelableInternal(Parcel.java:5229)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.os.Parcel.readParcelable(Parcel.java:5211)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3349)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.os.Parcel.createException(Parcel.java:3338)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3321)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3263)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.app.IActivityManager$Stub$Proxy.startService(IActivityManager.java:6740)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2110)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2075)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:877)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:871)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:563)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at androidx.work.impl.Processor.startForeground(Processor.java:205)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater.lambda$setForegroundAsync$0$androidx-work-impl-utils-WorkForegroundUpdater(WorkForegroundUpdater.java:93)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at androidx.work.ListenableFutureKt.executeAsync$lambda$4$lambda$3(ListenableFuture.kt:59)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at androidx.work.ListenableFutureKt$$ExternalSyntheticLambda3.run(D8$$SyntheticClass:0)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-04 17:35:49.103 24393 24447 W github_upload: 	at java.lang.Thread.run(Thread.java:1119)
+12-04 17:35:49.105 24393 24415 D WM-GreedyScheduler: Cancelling work ID c04746e9-7b1a-40ae-8701-13639c237939
+12-04 17:35:49.107 24393 24445 I WM-Processor: Moving WorkSpec (d1b9b99a-5e7d-4fc4-98dd-89762c9dcd0b) to the foreground
+12-04 17:35:49.109 24393 24445 D WM-WorkProgressUpdater: Updating progress for 1e237431-ff29-463c-ba6c-9572944402da (Data {pct : 3, mode : startup_runtime_logs})
+12-04 17:35:49.109 24393 24447 W github_upload: doWork: setForeground failed; continuing best-effort. err=startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:49.109 24393 24447 W github_upload: android.app.ForegroundServiceStartNotAllowedException: startForegroundService() not allowed due to mAllowStartForeground false: service com.negi.survey/androidx.work.impl.foreground.SystemForegroundService
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:54)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.app.ForegroundServiceStartNotAllowedException$1.createFromParcel(ForegroundServiceStartNotAllowedException.java:50)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.os.Parcel.readParcelableInternal(Parcel.java:5229)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.os.Parcel.readParcelable(Parcel.java:5211)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3349)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.os.Parcel.createException(Parcel.java:3338)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3321)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.os.Parcel.readException(Parcel.java:3263)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.app.IActivityManager$Stub$Proxy.startService(IActivityManager.java:6740)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:2110)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.app.ContextImpl.startForegroundService(ContextImpl.java:2075)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at android.content.ContextWrapper.startForegroundService(ContextWrapper.java:877)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at androidx.core.content.ContextCompat$Api26Impl.startForegroundService(ContextCompat.java:871)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at androidx.core.content.ContextCompat.startForegroundService(ContextCompat.java:563)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at androidx.work.impl.Processor.startForeground(Processor.java:205)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater.lambda$setForegroundAsync$0$androidx-work-impl-utils-WorkForegroundUpdater(WorkForegroundUpdater.java:93)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at androidx.work.impl.utils.WorkForegroundUpdater$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at androidx.work.ListenableFutureKt.executeAsync$lambda$4$lambda$3(ListenableFuture.kt:59)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at androidx.work.ListenableFutureKt$$ExternalSyntheticLambda3.run(D8$$SyntheticClass:0)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-04 17:35:49.109 24393 24447 W github_upload: 	at java.lang.Thread.run(Thread.java:1119)
+12-04 17:35:49.111 24393 24552 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-04 17:35:49.111 24393 24552 D WM-WorkConstraintsTrack: Not dispatching constraint state yet: isBlocked=null, capabilitiesInitialized=true
+12-04 17:35:49.111 24393 24552 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onBlockedStatusChanged callback false
+12-04 17:35:49.112 24393 24446 I WM-Processor: Moving WorkSpec (1e237431-ff29-463c-ba6c-9572944402da) to the foreground
+12-04 17:35:49.115 24393 24446 D WM-WorkProgressUpdater: Updating progress for d1b9b99a-5e7d-4fc4-98dd-89762c9dcd0b (Data {pct : 3, mode : startup_ring_logs})
+12-04 17:35:49.116 24393 24446 I WM-Processor: Moving WorkSpec (d1b9b99a-5e7d-4fc4-98dd-89762c9dcd0b) to the foreground
+12-04 17:35:49.118 24393 24446 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=1e237431-ff29-463c-ba6c-9572944402da, generation=0)
+12-04 17:35:49.119 24393 24446 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=d1b9b99a-5e7d-4fc4-98dd-89762c9dcd0b, generation=0)
+12-04 17:35:49.119 24393 24446 D WM-Processor: Work WorkGenerationalId(workSpecId=1e237431-ff29-463c-ba6c-9572944402da, generation=0) is already enqueued for processing
+12-04 17:35:49.120 24393 24415 D WM-Processor: Work WorkGenerationalId(workSpecId=d1b9b99a-5e7d-4fc4-98dd-89762c9dcd0b, generation=0) is already enqueued for processing
+12-04 17:35:49.480 24393 24415 D WM-WorkProgressUpdater: Updating progress for ec4be724-80c0-469f-a92b-42542edadc1a (Data {pct : 41, mode : file})
+12-04 17:35:49.485 24393 24415 I WM-Processor: Moving WorkSpec (ec4be724-80c0-469f-a92b-42542edadc1a) to the foreground
+12-04 17:35:49.489 24393 24446 D WM-WorkProgressUpdater: Updating progress for ec4be724-80c0-469f-a92b-42542edadc1a (Data {pct : 72, mode : file})
+12-04 17:35:49.491 24393 24446 I WM-Processor: Moving WorkSpec (ec4be724-80c0-469f-a92b-42542edadc1a) to the foreground
+12-04 17:35:49.494 24393 24445 D WM-WorkProgressUpdater: Updating progress for ec4be724-80c0-469f-a92b-42542edadc1a (Data {pct : 90, mode : file})
+12-04 17:35:49.496 24393 24445 I WM-Processor: Moving WorkSpec (ec4be724-80c0-469f-a92b-42542edadc1a) to the foreground
+12-04 17:35:49.517 24393 24430 D WM-WorkProgressUpdater: Updating progress for 44062958-d2de-4cd7-a813-caf20ed045e5 (Data {pct : 29, mode : file})
+12-04 17:35:49.519 24393 24430 I WM-Processor: Moving WorkSpec (44062958-d2de-4cd7-a813-caf20ed045e5) to the foreground
+12-04 17:35:49.521 24393 24430 D WM-WorkProgressUpdater: Updating progress for 44062958-d2de-4cd7-a813-caf20ed045e5 (Data {pct : 49, mode : file})
+12-04 17:35:49.526 24393 24430 I WM-Processor: Moving WorkSpec (44062958-d2de-4cd7-a813-caf20ed045e5) to the foreground
+12-04 17:35:49.531 24393 24445 D WM-WorkProgressUpdater: Updating progress for 44062958-d2de-4cd7-a813-caf20ed045e5 (Data {pct : 68, mode : file})
+12-04 17:35:49.532 24393 24445 I WM-Processor: Moving WorkSpec (44062958-d2de-4cd7-a813-caf20ed045e5) to the foreground
+12-04 17:35:49.535 24393 24445 D WM-WorkProgressUpdater: Updating progress for 44062958-d2de-4cd7-a813-caf20ed045e5 (Data {pct : 88, mode : file})
+12-04 17:35:49.536 24393 24446 I WM-Processor: Moving WorkSpec (44062958-d2de-4cd7-a813-caf20ed045e5) to the foreground
+12-04 17:35:49.538 24393 24446 D WM-WorkProgressUpdater: Updating progress for 44062958-d2de-4cd7-a813-caf20ed045e5 (Data {pct : 90, mode : file})
+12-04 17:35:49.539 24393 24446 I WM-Processor: Moving WorkSpec (44062958-d2de-4cd7-a813-caf20ed045e5) to the foreground
+12-04 17:35:49.541 24393 24446 D WM-WorkProgressUpdater: Updating progress for ce344f93-8ddc-4e3b-afd8-e737f17d1e89 (Data {pct : 90, mode : file})
+12-04 17:35:49.543 24393 24446 I WM-Processor: Moving WorkSpec (ce344f93-8ddc-4e3b-afd8-e737f17d1e89) to the foreground
+12-04 17:35:49.545 24393 24446 D WM-WorkProgressUpdater: Updating progress for c2ed9f35-7208-41f1-9c07-206d54d1755c (Data {pct : 90, mode : file})
+12-04 17:35:49.547 24393 24446 I WM-Processor: Moving WorkSpec (c2ed9f35-7208-41f1-9c07-206d54d1755c) to the foreground
