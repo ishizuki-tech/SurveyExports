@@ -1,0 +1,142 @@
+event_utc=2026-12-13T16:15:50.883569Z
+capture_start_utc=2026-12-13T16:15:50.865Z
+capture_end_utc=2026-12-13T16:17:54.257394Z
+collection_scope=process_runtime_segment
+collector_process_session=d2046065-5d27-4fd8-9760-b56a0ec48e66
+collector_process_pid=25255
+survey_id=01a27030-1e5b-7ec4-91ff-965a986a3a17
+survey_active_start_utc=2026-12-13T16:15:50.865Z
+survey_active_end_utc=active at capture
+survey_process_session=d2046065-5d27-4fd8-9760-b56a0ec48e66
+survey_process_pid=25255
+=== RuntimeLogStore Header ===
+ts=2026-12-13T16:15:50.883569Z
+v2_process_session=d2046065-5d27-4fd8-9760-b56a0ec48e66
+v2_profile=PRODUCTION
+fileNameFormat=LEGACY
+appId=com.negi.survey
+versionName=0.0.1
+versionCode=204
+debug=false
+device=samsung SM-S931U1
+sdk=37
+pid=25255
+==============================
+2026-12-13T16:15:50.883Z I/RuntimeLogStore [rtlog-io] --- rotated (reason=survey_started) ---
+2026-12-13T16:15:50.865Z D/SurveyVM [main] activateRunIfNeeded(advanceToNext:Pre1) -> runNoteLen=52, draftCleared=true, uuid=01a27030-1e5b-7ec4-91ff-965a986a3a17
+2026-12-13T16:15:50.866Z D/SurveyVM [main] push -> Pre1, navSize=2, stackSize=2
+2026-12-13T16:15:55.043Z D/SurveyVM [main] push -> Pre2, navSize=3, stackSize=3
+2026-12-13T16:15:57.550Z D/SurveyVM [main] push -> RespondentCategory, navSize=4, stackSize=4
+2026-12-13T16:15:59.875Z D/SurveyVM [main] push -> Pre3, navSize=5, stackSize=5
+2026-12-13T16:16:05.983Z D/SurveyVM [main] push -> Pre4, navSize=6, stackSize=6
+2026-12-13T16:16:09.456Z D/SurveyVM [main] push -> Pre5, navSize=7, stackSize=7
+2026-12-13T16:16:11.422Z D/SurveyVM [main] push -> Q00, navSize=8, stackSize=8
+2026-12-13T16:16:14.547Z D/SurveyVM [main] clearAudioRefs -> q=ConsentDeclined
+2026-12-13T16:16:14.547Z D/SurveyVM [main] push -> Q01, navSize=9, stackSize=9
+2026-12-13T16:16:21.244Z D/SurveyVM [main] push -> Q02, navSize=10, stackSize=10
+2026-12-13T16:16:22.710Z D/SurveyVM [main] push -> Q03, navSize=11, stackSize=11
+2026-12-13T16:16:24.460Z D/SurveyVM [main] push -> Q04, navSize=12, stackSize=12
+2026-12-13T16:16:29.341Z D/SurveyVM [main] push -> Q05, navSize=13, stackSize=13
+2026-12-13T16:16:40.362Z D/SurveyVM [DefaultDispatcher-worker-5] addAudioRef -> q=Q05, file=2026-12-13_16-15-31Z_voice_SM-S931U1_F757B79A4E33_01a27030-1e5b-7ec4-91ff-965a986a3a17_Q05_1d8c804d-7ba9-4817-82c5-5c21dabe149b.wav, sid=01a27030-1e5b-7ec4-91ff-965a986a3a17
+2026-12-13T16:16:41.793Z D/SurveyVM [main] push -> Q06, navSize=14, stackSize=14
+2026-12-13T16:16:44.268Z D/SurveyVM [main] push -> Q07, navSize=15, stackSize=15
+2026-12-13T16:16:44.284Z D/SurveyVM [main] hasTwoStepPrompt[Q07] -> true (eval=248, fu=273)
+2026-12-13T16:16:50.310Z D/AiScreen [main] Speech started (node=Q07 role=MAIN)
+2026-12-13T16:17:01.247Z D/SurveyVM [DefaultDispatcher-worker-1] addAudioRef -> q=Q07, file=2026-12-13_16-15-31Z_voice_SM-S931U1_F757B79A4E33_01a27030-1e5b-7ec4-91ff-965a986a3a17_Q07_2c17c287-031d-4066-83c9-adfea87659bb.wav, sid=01a27030-1e5b-7ec4-91ff-965a986a3a17
+2026-12-13T16:17:01.291Z D/AiScreen [main] Speech committed (node=Q07 role=MAIN len=70)
+2026-12-13T16:17:03.794Z D/SurveyVM [main] getEvalPrompt[Q07] -> len=359
+2026-12-13T16:17:03.799Z D/LiteRtRepository [DefaultDispatcher-worker-5] [1] request start model='Gemma3n4B' prompt.len=3005 sha=10182aae039a4d53 gateWaitMs=3
+2026-12-13T16:17:03.799Z D/LiteRtRepository [DefaultDispatcher-worker-5] [part=000] [1] PROMPT (FULL) sha=10182aae039a4d53
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Before emitting JSON, compare every candidate missing point against the original answer and every answered follow-up pair. If an answered follow-up directly supplies that information, do not include it in missing_points. Recompute score, missing_points, and followup_needed together as one consistent final decision. Treat each independently answerable required component as a separate missing_points item; never combine independently answerable deficiencies. After every answered follow-up, recompute components independently and omit each supplied component even when another component from the same target remains missing. When a Required component catalog is present, evaluate each catalog item independently: missing_points may contain only configured component IDs. Omit IDs whose component is supplied by the original answer or answered follow-up pairs; never return component descriptions or questions as missing_points. When a Required components block is present, missing_points may contain only the exact text of unresolved configured components. Separate relevance from completeness. An answer can discuss the right topic but still be incomplete. Score 90-100 only when the respondent explicitly provides every material component requested by the Expected answer target and Question. Do not infer missing details from general knowledge, plausibility, or a bare statement that an event occurred. A concise answer may be complete. A verbose or relevant answer that omits any material requested component must score below 90. For example, saying that an event occurred without describing its requested effect is incomplete. Consistency rule: if missing_points is non-empty or followup_needed is true, score must be an integer from 1 to 89. Scores 90-100 are allowed only when missing_points=[] and followup_needed=false. Never use score 90 as a borderline value when anything is missing. For any score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target. Write missing_points in English.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Expected answer target: Whether FAW affected the crop and, if yes, at least one concrete description of its effect, such as yield loss or a type of crop damage.
+Question: Has fall armyworm ever attacked your maize? If yes, what loss did you get?
+Original answer: I lost half of my crop due to fall armyworm over the last three years.
+Answered followup pairs:
+2026-12-13T16:17:03.800Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-13T16:17:03.800Z D/LiteRtRepository [DefaultDispatcher-worker-5] [1] initializeIfNeeded ok initMs=1
+2026-12-13T16:17:03.800Z D/LiteRtLM [DefaultDispatcher-worker-5] runInference start: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' runId=1 hasText=true originalTextLen=3005 effectiveTextLen=3005 images=0 audioClips=0
+2026-12-13T16:17:03.801Z D/LiteRtLM [DefaultDispatcher-worker-5] LiteRT-LM sendMessageAsync(text): key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' runId=1 len=3005 maxOutputTokens=64
+2026-12-13T16:17:03.827Z D/LiteRtLM [DefaultDispatcher-worker-5] sendMessageAsync accepted: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' runId=1 dispatchMs=26
+2026-12-13T16:17:06.216Z W/LiteRtLM [Thread-7] Inference first output: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' runId=1 ttftMs=2415 dispatchMs=26 postDispatchTtftMs=2389 requestToFirstOutputMs=2416
+2026-12-13T16:17:07.375Z W/LiteRtLM [DefaultDispatcher-worker-3] Inference timing: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' runId=1 ttftMs=2415 dispatchMs=26 postDispatchTtftMs=2389 totalMs=3574 callbacks=18 outputChars=56 cancelled=false error=false requestTotalMs=3575
+2026-12-13T16:17:07.375Z I/LiteRtLM [DefaultDispatcher-worker-3] LiteRT completion: runId=1 terminal=normal_onDone phase=unavailable engineTokenCapacity=1024 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=56 callbacks=18
+2026-12-13T16:17:07.375Z D/LiteRtRepository [main] [1] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-13T16:17:07.376Z D/LiteRtRepository [main] [1] native cleanup safepoint
+2026-12-13T16:17:07.378Z I/AiViewModel [DefaultDispatcher-worker-3] run[1] done: phase=EVAL mode=EVAL_JSON score=95 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-13T16:17:07.608Z D/LiteRtRepository [DefaultDispatcher-worker-3] [1] Conversation reset completed after safepoint
+2026-12-13T16:17:07.609Z D/LiteRtRepository [DefaultDispatcher-worker-5] [part=000] [1] FINALIZE: managed-completion
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=1 model='Gemma3n4B' reason=managed-completion
+totalMs=3811 inferenceMs=3808 firstTokenMs=2416
+logicalDone=true logicalDoneAt=83992864
+managedInferenceSettled=true cancelTag='null'
+lastDeltaMsAgo=236 lastEventMsAgo=232
+chunks=18 emittedChars=56 capturedAll=true out.len=56
+=== OUTPUT (FULL) ===
+{"score":95,"missing_points":[],"followup_needed":false}
+2026-12-13T16:17:10.172Z D/SurveyVM [main] push -> Q08, navSize=16, stackSize=16
+2026-12-13T16:17:10.178Z D/SurveyVM [main] hasTwoStepPrompt[Q08] -> true (eval=218, fu=243)
+2026-12-13T16:17:11.015Z D/SurveyVM [main] push -> Q09, navSize=17, stackSize=17
+2026-12-13T16:17:11.019Z D/SurveyVM [main] hasTwoStepPrompt[Q09] -> true (eval=224, fu=249)
+2026-12-13T16:17:11.599Z D/SurveyVM [main] push -> Q10, navSize=18, stackSize=18
+2026-12-13T16:17:11.602Z D/SurveyVM [main] hasTwoStepPrompt[Q10] -> true (eval=258, fu=283)
+2026-12-13T16:17:12.089Z D/SurveyVM [main] push -> Q11, navSize=19, stackSize=19
+2026-12-13T16:17:12.094Z D/SurveyVM [main] hasTwoStepPrompt[Q11] -> true (eval=266, fu=291)
+2026-12-13T16:17:12.598Z D/SurveyVM [main] push -> Q12, navSize=20, stackSize=20
+2026-12-13T16:17:12.602Z D/SurveyVM [main] hasTwoStepPrompt[Q12] -> true (eval=248, fu=273)
+2026-12-13T16:17:13.556Z D/SurveyVM [main] push -> Q13, navSize=21, stackSize=21
+2026-12-13T16:17:13.561Z D/SurveyVM [main] hasTwoStepPrompt[Q13] -> true (eval=221, fu=246)
+2026-12-13T16:17:14.456Z D/SurveyVM [main] push -> Q14a, navSize=22, stackSize=22
+2026-12-13T16:17:14.462Z D/SurveyVM [main] hasTwoStepPrompt[Q14a] -> false (eval=0, fu=0)
+2026-12-13T16:17:16.623Z D/SurveyVM [main] clearAudioRefs -> q=Q14b
+2026-12-13T16:17:16.623Z D/SurveyVM [main] push -> Q15, navSize=23, stackSize=23
+2026-12-13T16:17:16.633Z D/SurveyVM [main] hasTwoStepPrompt[Q15] -> true (eval=185, fu=210)
+2026-12-13T16:17:18.138Z D/SurveyVM [main] push -> Q16, navSize=24, stackSize=24
+2026-12-13T16:17:18.142Z D/SurveyVM [main] hasTwoStepPrompt[Q16] -> true (eval=200, fu=225)
+2026-12-13T16:17:20.203Z D/AiScreen [main] Speech started (node=Q16 role=MAIN)
+2026-12-13T16:17:32.628Z D/SurveyVM [DefaultDispatcher-worker-1] addAudioRef -> q=Q16, file=2026-12-13_16-15-31Z_voice_SM-S931U1_F757B79A4E33_01a27030-1e5b-7ec4-91ff-965a986a3a17_Q16_8d2e2226-d052-4894-9dd6-d22dff6c1249.wav, sid=01a27030-1e5b-7ec4-91ff-965a986a3a17
+2026-12-13T16:17:32.666Z D/AiScreen [main] Speech committed (node=Q16 role=MAIN len=107)
+2026-12-13T16:17:34.790Z D/SurveyVM [main] getEvalPrompt[Q16] -> len=512
+2026-12-13T16:17:34.791Z D/LiteRtRepository [DefaultDispatcher-worker-4] [2] request start model='Gemma3n4B' prompt.len=3159 sha=8d5683f4d500bd2a gateWaitMs=0
+2026-12-13T16:17:34.791Z D/LiteRtRepository [DefaultDispatcher-worker-4] [part=000] [2] PROMPT (FULL) sha=8d5683f4d500bd2a
+Evaluate only the original survey target using all supplied answers.
+Return only compact JSON {"score":N,"missing_points":[],"followup_needed":false}. N must be an integer 1-100 for relevance, completeness and accuracy against the original target. Evaluate the original answer and all answered followup pairs together. Before emitting JSON, compare every candidate missing point against the original answer and every answered follow-up pair. If an answered follow-up directly supplies that information, do not include it in missing_points. Recompute score, missing_points, and followup_needed together as one consistent final decision. Treat each independently answerable required component as a separate missing_points item; never combine independently answerable deficiencies. After every answered follow-up, recompute components independently and omit each supplied component even when another component from the same target remains missing. When a Required component catalog is present, evaluate each catalog item independently: missing_points may contain only configured component IDs. Omit IDs whose component is supplied by the original answer or answered follow-up pairs; never return component descriptions or questions as missing_points. When a Required components block is present, missing_points may contain only the exact text of unresolved configured components. Separate relevance from completeness. An answer can discuss the right topic but still be incomplete. Score 90-100 only when the respondent explicitly provides every material component requested by the Expected answer target and Question. Do not infer missing details from general knowledge, plausibility, or a bare statement that an event occurred. A concise answer may be complete. A verbose or relevant answer that omits any material requested component must score below 90. For example, saying that an event occurred without describing its requested effect is incomplete. Consistency rule: if missing_points is non-empty or followup_needed is true, score must be an integer from 1 to 89. Scores 90-100 are allowed only when missing_points=[] and followup_needed=false. Never use score 90 as a borderline value when anything is missing. For any score below 90, missing_points must contain the specific missing or ambiguous target-required information and followup_needed must be true. Otherwise missing_points is empty and followup_needed is false. Do not generate a question. Do not penalize style or request information outside the target. Write missing_points in English.
+Keep missing_points concise.
+One JSON object only; no markdown or generated question.
+INPUT:
+Expected answer target: Where maize is usually sold after harvest and the reason for choosing that market/buyer.
+Question: Where do you usually sell your maize after harvesting, and why do you choose to sell there?
+Original answer: I sell my maize at the local market because I don't have to pay anything to get my crops there. It is easy.
+Answered followup pairs: 
+Required component catalog:
+- sale_destination: Usual market or buyer after harvest
+- destination_reason: Reason for choosing that market or buyer
+2026-12-13T16:17:34.791Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-13T16:17:34.792Z D/LiteRtRepository [DefaultDispatcher-worker-5] [2] initializeIfNeeded ok initMs=1
+2026-12-13T16:17:34.792Z D/LiteRtLM [DefaultDispatcher-worker-5] runInference start: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' runId=2 hasText=true originalTextLen=3159 effectiveTextLen=3159 images=0 audioClips=0
+2026-12-13T16:17:34.793Z D/LiteRtLM [DefaultDispatcher-worker-5] LiteRT-LM sendMessageAsync(text): key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' runId=2 len=3159 maxOutputTokens=64
+2026-12-13T16:17:34.798Z D/LiteRtLM [DefaultDispatcher-worker-5] sendMessageAsync accepted: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' runId=2 dispatchMs=5
+2026-12-13T16:17:36.577Z W/LiteRtLM [Thread-26] Inference first output: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' runId=2 ttftMs=1784 dispatchMs=5 postDispatchTtftMs=1779 requestToFirstOutputMs=1785
+2026-12-13T16:17:38.472Z W/LiteRtLM [DefaultDispatcher-worker-4] Inference timing: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' runId=2 ttftMs=1784 dispatchMs=5 postDispatchTtftMs=1779 totalMs=3679 callbacks=27 outputChars=94 cancelled=false error=false requestTotalMs=3680
+2026-12-13T16:17:38.472Z I/LiteRtLM [DefaultDispatcher-worker-4] LiteRT completion: runId=2 terminal=normal_onDone phase=unavailable engineTokenCapacity=1024 prefillTokens=-1 decodeTokens=-1 kvTokens=-1 outputChars=94 callbacks=27
+2026-12-13T16:17:38.473Z D/LiteRtRepository [main] [2] logical done=true; responseClosed=true; waiting native cleanup
+2026-12-13T16:17:38.473Z D/LiteRtRepository [main] [2] native cleanup safepoint
+2026-12-13T16:17:38.476Z I/AiViewModel [DefaultDispatcher-worker-1] run[2] done: phase=EVAL mode=EVAL_JSON score=75 FU0.len=0 FU0.sha16=none commit=true err=<none>
+2026-12-13T16:17:38.661Z D/LiteRtRepository [DefaultDispatcher-worker-1] [2] Conversation reset completed after safepoint
+2026-12-13T16:17:38.661Z D/LiteRtRepository [DefaultDispatcher-worker-1] [part=000] [2] FINALIZE: managed-completion
+=== AI TRACE STATS (LiteRtRepository) ===
+rid=2 model='Gemma3n4B' reason=managed-completion
+totalMs=3870 inferenceMs=3869 firstTokenMs=1788
+logicalDone=true logicalDoneAt=84023962
+managedInferenceSettled=true cancelTag='null'
+lastDeltaMsAgo=190 lastEventMsAgo=188
+chunks=27 emittedChars=94 capturedAll=true out.len=94
+=== OUTPUT (FULL) ===
+{"score": 75, "missing_points": ["reason for choosing local market"], "followup_needed": true}
+2026-12-13T16:17:46.638Z D/SurveyVM [main] push -> Q17, navSize=25, stackSize=25
+2026-12-13T16:17:46.643Z D/SurveyVM [main] hasTwoStepPrompt[Q17] -> false (eval=0, fu=0)
+2026-12-13T16:17:48.173Z D/SurveyVM [main] push -> Review, navSize=26, stackSize=26
