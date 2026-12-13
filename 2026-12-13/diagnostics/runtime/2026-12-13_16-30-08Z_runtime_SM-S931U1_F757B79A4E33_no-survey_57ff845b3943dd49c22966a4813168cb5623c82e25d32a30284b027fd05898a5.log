@@ -1,0 +1,82 @@
+event_utc=2026-12-13T16:30:08.817980Z
+capture_start_utc=2026-12-13T16:30:08.817980Z
+capture_end_utc=2026-12-13T16:31:59.573976Z
+collection_scope=process_runtime_segment
+collector_process_session=d2046065-5d27-4fd8-9760-b56a0ec48e66
+collector_process_pid=25255
+=== RuntimeLogStore Header ===
+ts=2026-12-13T16:30:08.817980Z
+v2_process_session=d2046065-5d27-4fd8-9760-b56a0ec48e66
+v2_profile=PRODUCTION
+fileNameFormat=LEGACY
+appId=com.negi.survey
+versionName=0.0.1
+versionCode=204
+debug=false
+device=samsung SM-S931U1
+sdk=37
+pid=25255
+==============================
+2026-12-13T16:30:08.819Z I/RuntimeLogStore [rtlog-io] --- rotated (reason=plain_snapshot:survey_finalized) ---
+2026-12-13T16:30:09.324Z D/SurveyVM [main] push -> Done, navSize=27, stackSize=27
+2026-12-13T16:31:26.733Z D/SurveyVM [main] resetAudioRefs -> cleared
+2026-12-13T16:31:26.734Z D/SurveyVM [main] resetNavToStart -> key=com.negi.survey.vm.FlowHome@dcf7969, navSize=1
+2026-12-13T16:31:26.734Z D/SurveyVM [main] resetToStart -> Start, session=1, uuid=01a2703e-b20b-7a72-b0d8-deac60559133, preserveDraft=false, draftLen=0
+2026-12-13T16:31:26.734Z I/AiViewModel [main] onCleared: ViewModel is being cleared -> stopCurrentRunInternal()
+2026-12-13T16:31:33.157Z D/LiteRtLM [DefaultDispatcher-worker-8] Initializing LiteRT-LM: model='Gemma3n4B', key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-13T16:31:33.157Z D/LiteRtLM [DefaultDispatcher-worker-8] Capabilities: image=false audio=false
+2026-12-13T16:31:33.157Z D/LiteRtLM [DefaultDispatcher-worker-8] Backend=com.google.ai.edge.litertlm.Backend$GPU@2e799a3 maxNumTokens=4096 (raw=4096) topK=64 topP=0.95 temp=1.0
+2026-12-13T16:31:33.157Z D/LiteRtLM [DefaultDispatcher-worker-8] Model path='/data/user/0/com.negi.survey/files/gemma-3n-E4B-it-int4.litertlm' sizeBytes=4919541760 lastModified=1795489676892
+2026-12-13T16:31:33.157Z W/LiteRtLM [DefaultDispatcher-worker-8] Large maxNumTokens=4096 requested. This increases KV-cache capacity and memory pressure. For short survey JSON/follow-up generation, validate whether a smaller configured value is sufficient.
+2026-12-13T16:31:33.157Z D/LiteRtLM [DefaultDispatcher-worker-8] LiteRT-LM native benchmark policy: enabled=false emulator=false
+2026-12-13T16:31:33.158Z D/LiteRtLM [DefaultDispatcher-worker-8] Speculative decoding / MTP policy: enabled=false runtimeFlagUpdated=true model='Gemma3n4B'
+2026-12-13T16:31:33.158Z D/LiteRtLM [DefaultDispatcher-worker-8] Engine cacheDir resolved: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' backend=com.google.ai.edge.litertlm.Backend$GPU@2e799a3 path='/data/user/0/com.negi.survey/no_backup/litertlm_cache/dca9a58a73f105c86a6fbd8550a8cf3a96cc490b' filesBefore=2
+2026-12-13T16:31:40.621Z W/LiteRtLM [DefaultDispatcher-worker-8] Engine.initialize completed: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' backend=com.google.ai.edge.litertlm.Backend$GPU@2e799a3 took=7462ms cacheFilesAfter=2
+2026-12-13T16:31:40.622Z D/LiteRtLM [DefaultDispatcher-worker-8] createConversation completed: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' took=0ms
+2026-12-13T16:31:40.622Z D/LiteRtLM [DefaultDispatcher-worker-8] LiteRT-LM initialization succeeded: model='Gemma3n4B', key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892' engineMs=7462 conversationMs=0 totalMs=7465
+2026-12-13T16:31:40.623Z D/AiTrace [main] Installed (enabled=true ringEnabled=true)
+2026-12-13T16:31:40.626Z D/SurveyVM [main] init -> Start, session=0, uuid=01a2703e-e851-792d-bfa6-1a01a6cf8a08, navSize=1, graphSize=29
+2026-12-13T16:31:40.629Z D/SurveyVM [main] config.validate -> issues=0
+2026-12-13T16:31:40.629Z D/SurveyVM [main] promptSources -> legacy=10, eval=0, follow=0
+2026-12-13T16:31:40.629Z D/SurveyVM [main] promptSources.preview -> legacy=[Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14b, Q15, Q16], eval=[], follow=[]
+2026-12-13T16:31:40.629Z D/SurveyVM [main] hasTwoStepPrompt[Q07] -> true (eval=244, fu=155)
+2026-12-13T16:31:40.629Z D/SurveyVM [main] hasTwoStepPrompt[Q08] -> true (eval=198, fu=223)
+2026-12-13T16:31:40.629Z D/SurveyVM [main] hasTwoStepPrompt[Q09] -> true (eval=216, fu=241)
+2026-12-13T16:31:40.629Z D/SurveyVM [main] hasTwoStepPrompt[Q10] -> true (eval=257, fu=282)
+2026-12-13T16:31:40.629Z D/SurveyVM [main] hasTwoStepPrompt[Q11] -> true (eval=784, fu=650)
+2026-12-13T16:31:40.629Z D/SurveyVM [main] hasTwoStepPrompt[Q12] -> true (eval=348, fu=259)
+2026-12-13T16:31:40.629Z D/SurveyVM [main] hasTwoStepPrompt[Q13] -> true (eval=781, fu=234)
+2026-12-13T16:31:40.629Z D/SurveyVM [main] hasTwoStepPrompt[Q14b] -> true (eval=150, fu=175)
+2026-12-13T16:31:40.629Z D/SurveyVM [main] hasTwoStepPrompt[Q15] -> true (eval=167, fu=192)
+2026-12-13T16:31:40.629Z D/SurveyVM [main] hasTwoStepPrompt[Q16] -> true (eval=194, fu=219)
+2026-12-13T16:31:40.629Z D/SurveyVM [main] AI prompt coverage OK (aiCount=10)
+2026-12-13T16:31:40.646Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65120|ino=117545|size=4919541760|mtime=1795489676892'
+2026-12-13T16:31:40.647Z D/LiteRtRepository [main] warmUp: initializeIfNeeded ok gateWaitMs=0 initMs=1
+2026-12-13T16:31:40.647Z D/LiteRtRepository [main] warmUp: Engine ready; representative inference disabled totalMs=1
+2026-12-13T16:31:43.541Z D/SurveyVM [main] setRunFreeText(draft) -> len=5
+2026-12-13T16:31:45.343Z D/SurveyVM [main] setRunFreeText(draft) -> len=13
+2026-12-13T16:31:46.932Z D/SurveyVM [main] setRunFreeText(draft) -> len=19
+2026-12-13T16:31:47.875Z D/SurveyVM [main] setRunFreeText(draft) -> len=20
+2026-12-13T16:31:47.883Z D/SurveyVM [main] setRunFreeText(draft) -> len=21
+2026-12-13T16:31:48.869Z D/SurveyVM [main] setRunFreeText(draft) -> len=22
+2026-12-13T16:31:49.459Z D/SurveyVM [main] setRunFreeText(draft) -> len=23
+2026-12-13T16:31:50.281Z D/SurveyVM [main] setRunFreeText(draft) -> len=24
+2026-12-13T16:31:51.186Z D/SurveyVM [main] setRunFreeText(draft) -> len=26
+2026-12-13T16:31:52.704Z D/SurveyVM [main] setRunFreeText(draft) -> len=27
+2026-12-13T16:31:52.706Z D/SurveyVM [main] setRunFreeText(draft) -> len=28
+2026-12-13T16:31:52.923Z D/SurveyVM [main] setRunFreeText(draft) -> len=29
+2026-12-13T16:31:53.134Z D/SurveyVM [main] setRunFreeText(draft) -> len=30
+2026-12-13T16:31:53.534Z D/SurveyVM [main] setRunFreeText(draft) -> len=31
+2026-12-13T16:31:53.793Z D/SurveyVM [main] setRunFreeText(draft) -> len=32
+2026-12-13T16:31:53.982Z D/SurveyVM [main] setRunFreeText(draft) -> len=33
+2026-12-13T16:31:54.163Z D/SurveyVM [main] setRunFreeText(draft) -> len=34
+2026-12-13T16:31:54.548Z D/SurveyVM [main] setRunFreeText(draft) -> len=37
+2026-12-13T16:31:54.976Z D/SurveyVM [main] setRunFreeText(draft) -> len=38
+2026-12-13T16:31:55.283Z D/SurveyVM [main] setRunFreeText(draft) -> len=39
+2026-12-13T16:31:55.510Z D/SurveyVM [main] setRunFreeText(draft) -> len=40
+2026-12-13T16:31:55.883Z D/SurveyVM [main] setRunFreeText(draft) -> len=41
+2026-12-13T16:31:56.167Z D/SurveyVM [main] setRunFreeText(draft) -> len=42
+2026-12-13T16:31:56.449Z D/SurveyVM [main] setRunFreeText(draft) -> len=43
+2026-12-13T16:31:56.865Z D/SurveyVM [main] setRunFreeText(draft) -> len=44
+2026-12-13T16:31:57.047Z D/SurveyVM [main] setRunFreeText(draft) -> len=45
+2026-12-13T16:31:57.323Z D/SurveyVM [main] setRunFreeText(draft) -> len=46
