@@ -1,0 +1,63 @@
+event_utc=2026-12-15T00:46:25.404724Z
+capture_start_utc=2026-12-15T00:46:25.371Z
+capture_end_utc=2026-12-15T00:48:45.923578Z
+collection_scope=process_runtime_segment
+collector_process_session=bec07809-e4fc-42d5-97d1-2b06a150b5e6
+collector_process_pid=6909
+=== RuntimeLogStore Header ===
+ts=2026-12-15T00:46:25.404724Z
+v2_process_session=bec07809-e4fc-42d5-97d1-2b06a150b5e6
+v2_profile=PRODUCTION
+fileNameFormat=LEGACY
+appId=com.negi.survey
+versionName=0.0.1
+versionCode=205
+debug=false
+device=Google Pixel 9a
+sdk=36
+pid=6909
+==============================
+2026-12-15T00:46:25.405Z I/RuntimeLogStore [rtlog-io] start: actor launched (fileNameFormat=LEGACY)
+2026-12-15T00:46:25.371Z D/SurveyApp [main] attachBaseContext: pid=6909 process=com.negi.survey isMain=true sdk=36
+2026-12-15T00:46:25.371Z D/SurveyApp [main] bootTiming: attachBaseContext total=7ms
+2026-12-15T00:46:25.371Z D/SurveyApp [main] Skipping WorkManager init in attachBaseContext; will init lazily on first enqueue.
+2026-12-15T00:46:25.371Z D/SurveyApp [main] CrashCapture installed: where=SurveyApp:attachBaseContext
+2026-12-15T00:46:25.374Z I/RuntimeLogStore [main] start repair: ctx/dir refreshed
+2026-12-15T00:46:25.374Z D/SurveyApp [main] bootTiming: RuntimeLogStore.start took=0ms
+2026-12-15T00:46:25.374Z D/SurveyApp [main] bootTiming: AppRingLogStore.install took=0ms
+2026-12-15T00:46:25.374Z D/SurveyApp [main] onCreate: pid=6909 process=com.negi.survey isMain=true sdk=36
+2026-12-15T00:46:25.374Z D/SurveyApp [main] CrashCapture installed: where=SurveyApp:onCreate(rewrap)
+2026-12-15T00:46:25.374Z D/SurveyApp [main] CrashCapture self-healing registered.
+2026-12-15T00:46:25.375Z D/SurveyApp [main] bootTiming: onCreate total=1ms
+2026-12-15T00:46:25.546Z D/SurveyApp [DefaultDispatcher-worker-2] Startup survey recovery deferred: delay=2500ms
+2026-12-15T00:46:28.047Z D/SurveyApp [DefaultDispatcher-worker-2] Survey recovery WorkManager available. where=startupSurveyUploads(initial) took=0ms
+2026-12-15T00:46:28.058Z D/SurveyApp [DefaultDispatcher-worker-2] Startup survey recovery complete: discovered=0 attempted=0 submitted=0 active=0 trackerUnconfirmed=0 uploaded=0 deferred=0 invalid=0 operationalFailures=0 duplicates=0 unclassified=0
+2026-12-15T00:47:46.951Z D/LiteRtLM [DefaultDispatcher-worker-1] Initializing LiteRT-LM: model='Gemma3n4B', key='fs|dev=65086|ino=209668|size=4919541760|mtime=1797295638566'
+2026-12-15T00:47:46.952Z D/LiteRtLM [DefaultDispatcher-worker-1] Capabilities: image=false audio=false
+2026-12-15T00:47:46.952Z D/LiteRtLM [DefaultDispatcher-worker-1] Backend=com.google.ai.edge.litertlm.Backend$GPU@50c33be maxNumTokens=1024 (raw=1024) topK=1 topP=0.0 temp=0.0
+2026-12-15T00:47:46.952Z D/LiteRtLM [DefaultDispatcher-worker-1] Model path='/data/data/com.negi.survey/files/gemma-3n-E4B-it-int4.litertlm' sizeBytes=4919541760 lastModified=1797295638566
+2026-12-15T00:47:46.952Z D/LiteRtLM [DefaultDispatcher-worker-1] LiteRT-LM native benchmark policy: enabled=false emulator=false
+2026-12-15T00:47:46.953Z D/LiteRtLM [DefaultDispatcher-worker-1] Speculative decoding / MTP policy: enabled=false runtimeFlagUpdated=true model='Gemma3n4B'
+2026-12-15T00:47:46.956Z D/LiteRtLM [DefaultDispatcher-worker-1] Engine cacheDir resolved: key='fs|dev=65086|ino=209668|size=4919541760|mtime=1797295638566' backend=com.google.ai.edge.litertlm.Backend$GPU@50c33be path='/data/user/0/com.negi.survey/no_backup/litertlm_cache/20da926416e0392b47a7b7a88ca3fa7f86208c86' filesBefore=0
+2026-12-15T00:48:22.444Z W/LiteRtLM [DefaultDispatcher-worker-1] Engine.initialize completed: key='fs|dev=65086|ino=209668|size=4919541760|mtime=1797295638566' backend=com.google.ai.edge.litertlm.Backend$GPU@50c33be took=35484ms cacheFilesAfter=2
+2026-12-15T00:48:22.469Z D/LiteRtLM [DefaultDispatcher-worker-1] createConversation completed: key='fs|dev=65086|ino=209668|size=4919541760|mtime=1797295638566' took=24ms
+2026-12-15T00:48:22.471Z D/LiteRtLM [DefaultDispatcher-worker-1] LiteRT-LM initialization succeeded: model='Gemma3n4B', key='fs|dev=65086|ino=209668|size=4919541760|mtime=1797295638566' engineMs=35484 conversationMs=24 totalMs=35520
+2026-12-15T00:48:22.509Z D/AiTrace [main] Installed (enabled=true ringEnabled=true)
+2026-12-15T00:48:22.520Z D/SurveyVM [main] init -> Start, session=0, uuid=01a2772c-01f0-7b2a-9591-ce8ad4370ed3, navSize=1, graphSize=29
+2026-12-15T00:48:22.526Z D/SurveyVM [main] config.validate -> issues=0
+2026-12-15T00:48:22.526Z D/SurveyVM [main] promptSources -> legacy=10, eval=0, follow=0
+2026-12-15T00:48:22.526Z D/SurveyVM [main] promptSources.preview -> legacy=[Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14b, Q15, Q16], eval=[], follow=[]
+2026-12-15T00:48:22.526Z D/SurveyVM [main] hasTwoStepPrompt[Q07] -> true (eval=248, fu=273)
+2026-12-15T00:48:22.526Z D/SurveyVM [main] hasTwoStepPrompt[Q08] -> true (eval=218, fu=243)
+2026-12-15T00:48:22.526Z D/SurveyVM [main] hasTwoStepPrompt[Q09] -> true (eval=224, fu=249)
+2026-12-15T00:48:22.526Z D/SurveyVM [main] hasTwoStepPrompt[Q10] -> true (eval=258, fu=283)
+2026-12-15T00:48:22.526Z D/SurveyVM [main] hasTwoStepPrompt[Q11] -> true (eval=266, fu=291)
+2026-12-15T00:48:22.526Z D/SurveyVM [main] hasTwoStepPrompt[Q12] -> true (eval=248, fu=273)
+2026-12-15T00:48:22.526Z D/SurveyVM [main] hasTwoStepPrompt[Q13] -> true (eval=221, fu=246)
+2026-12-15T00:48:22.526Z D/SurveyVM [main] hasTwoStepPrompt[Q14b] -> true (eval=160, fu=185)
+2026-12-15T00:48:22.526Z D/SurveyVM [main] hasTwoStepPrompt[Q15] -> true (eval=185, fu=210)
+2026-12-15T00:48:22.526Z D/SurveyVM [main] hasTwoStepPrompt[Q16] -> true (eval=200, fu=225)
+2026-12-15T00:48:22.526Z D/SurveyVM [main] AI prompt coverage OK (aiCount=10)
+2026-12-15T00:48:22.686Z D/LiteRtLM [slm-jni] initializeIfNeeded: warm runtime already ready: key='fs|dev=65086|ino=209668|size=4919541760|mtime=1797295638566'
+2026-12-15T00:48:22.718Z D/LiteRtRepository [main] warmUp: initializeIfNeeded ok gateWaitMs=0 initMs=36
+2026-12-15T00:48:22.718Z D/LiteRtRepository [main] warmUp: Engine ready; representative inference disabled totalMs=36
